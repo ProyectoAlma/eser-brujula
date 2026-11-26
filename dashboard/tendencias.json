@@ -1,47 +1,47 @@
 {
-  "actualizado": "23 nov 2026",
+  "actualizado": "26 nov 2026",
   "temas": [
     {
-      "t": "Solos entre tantos likes",
+      "t": "La fe vuelve a la conversación",
       "donde": "Mundo · Redes",
-      "que": "Un informe difundido en noviembre 2026 (Clinica Mayo) indica que 6 de cada 10 jovenes de la Gen Z viven aislamiento cronico pese a estar hiperconectados; la soledad ya se discute como emergencia de salud publica en la region.",
-      "alma": "La soledad como llamado, no como condena: una invitacion a volver al vinculo real, a la comunidad y al presente. Estar acompanado de verdad, no solo conectado.",
-      "idea": "Episodio sobre soledad y pertenencia cruzando con Nicolas Coronado (reconectar con el presente) o Pola Jankowska (relaciones liquidas y el regreso al alma)."
+      "que": "En 2026 se multiplican las notas (Expreso, El Nuevo Diario, medios de tendencias) sobre jóvenes de la Gen Z que recuperan la búsqueda espiritual y hablan de fe en público tras años de secularización.",
+      "alma": "La sed de sentido como brújula: volver al alma y a lo sagrado desde la escucha, sin dogma ni imposición, honrando cada camino.",
+      "idea": "Vivo o episodio 'la sed de alma de una generación', cruzando con Susana Weisleder (misticismo y espacios sagrados) o Nicolás Coronado (autoconocimiento)."
     },
     {
-      "t": "La salud mental, prioridad del mundo",
+      "t": "Rosalía y el pop que le habla a Dios",
+      "donde": "Mundo · Redes",
+      "que": "El álbum 'Lux' de Rosalía sigue siendo fenómeno cultural en 2026: mística, latín y lo sagrado dentro del pop, celebrado incluso por voces cercanas al Vaticano (La Nación, Rolling Stone).",
+      "alma": "La belleza como camino al alma: lo sagrado puede habitar lo cotidiano y lo popular, y el arte puede ser una forma de oración.",
+      "idea": "Reel o episodio sobre arte, belleza y espíritu, cruzando con Ines Sheero (diseño y moda con alma) o Susana Weisleder."
+    },
+    {
+      "t": "La recesión de la amistad",
+      "donde": "Mundo · Redes",
+      "que": "Medios de toda la región (El Economista, El Tiempo, Xataka, El Español, oct 2026) describen una 'recesión de la amistad': nunca tan conectados y tan solos, con los varones jóvenes entre los más afectados.",
+      "alma": "El vínculo real como medicina: elegir la presencia por sobre el like, y la comunidad por sobre la hiperindependencia.",
+      "idea": "Episodio sobre soledad y pertenencia, cruzando con Pola Jankowska (relaciones líquidas y el regreso al alma) o Gabriela Mattea (vínculos desde la Gestalt)."
+    },
+    {
+      "t": "Salud mental: de tabú a prioridad",
       "donde": "Mundo",
-      "que": "Encuestas sanitarias globales de noviembre 2026 muestran que la salud mental lidera las preocupaciones de salud por encima de otras dolencias y redefine que entendemos por bienestar.",
-      "alma": "Cuidar la mente y el alma es parte de una vida con sentido; pedir ayuda es un acto de valentia, no de debilidad. El foco: acompanamiento y esperanza.",
-      "idea": "Episodio 'sanar por dentro' cruzando con el Dr. Diego Ghersevich (salud mental y psicotrauma) o Gaby Vargas (inteligencia emocional)."
+      "que": "El Día Mundial de la Salud Mental 2026 puso el foco en que las voces reales se vuelvan poder real, y la salud mental juvenil encabeza la agenda sanitaria global (CambioColombia, Crónica).",
+      "alma": "Nombrar el dolor para poder sanarlo: esperanza, acompañamiento y comunidad por sobre la etiqueta del diagnóstico. Foco humano, sin morbo.",
+      "idea": "Episodio con eje resiliencia y esperanza, cruzando con el Dr. Diego Ghersevich (psicotrauma) o Gabriela Mattea; tratar con máximo tacto."
     },
     {
-      "t": "IA, fe y presencia",
+      "t": "IA inteligente, pero sin conciencia",
       "donde": "Mundo · Redes",
-      "que": "En noviembre 2026 crece el debate sobre apps y chatbots 'para hablar con Dios' y sobre un congreso catolico dedicado a la IA y la hiperconexion: la tecnologia empieza a mediar hasta la vida espiritual.",
-      "alma": "La IA puede ser herramienta, pero el encuentro con lo sagrado y con uno mismo pide silencio y presencia, no un algoritmo. Coherencia: usarla sin delegarle el alma.",
-      "idea": "Vivo o episodio 'IA, fe y presencia' cruzando con Susana Weisleder (misticismo y Cabala) o Gabriela Mattea (vinculos y sentido)."
+      "que": "El debate de 2026 (Infobae: 'el futuro será inteligente pero inconsciente'; informes de IA responsable) discute los límites de la inteligencia artificial y qué de lo humano no puede delegarse.",
+      "alma": "La conciencia y el alma como lo que ninguna máquina reemplaza: la tecnología al servicio del ser, no al revés.",
+      "idea": "Episodio 'educar y vivir en la era de la IA', cruzando con Valeria Odetti (educación y tecnología) o Araceli Ortega (IA y desigualdad)."
     },
     {
-      "t": "Bienestar con sentido, no por imagen",
-      "donde": "Mundo · Redes",
-      "que": "Las guias de tendencias de bienestar 2026 coinciden en un giro del biohacking estetico hacia la longevidad consciente, la salud hormonal y el autocuidado 'con proposito'.",
-      "alma": "Cuidar el cuerpo como templo y no como culto a la imagen: la salud al servicio de una vida con sentido.",
-      "idea": "Episodio de salud integral cruzando con Gladys Sastre (medicina integrativa y longevidad) o la Dra. Gabriela Morales (cuerpo, emociones y alma)."
-    },
-    {
-      "t": "Cerrar el ano soltando, no exigiendo",
+      "t": "Longevidad y bienestar con sentido",
       "donde": "Redes",
-      "que": "De cara a 2027 crecen los rituales de cierre de ano para soltar la autoexigencia y agradecer lo vivido: balances, 'revision del alma' y propositos que miran hacia adentro.",
-      "alma": "La gratitud como brujula: mirar atras con ternura y agradecer antes de exigir. El balance del alma por encima del balance de metas.",
-      "idea": "Serie de fin de ano 'revision del alma' cruzando con Tati Ballesteros (honrar la vida, salir del piloto automatico)."
-    },
-    {
-      "t": "Atravesar la enfermedad con esperanza",
-      "donde": "Mundo",
-      "que": "La conversacion publica sobre transitar la enfermedad y el duelo acompanado sigue vigente, de la mano de campanas de concientizacion y testimonios de resiliencia.",
-      "alma": "El foco en lo humano: la sanacion, la fe, la esperanza y el sentido en medio del dolor; nunca el morbo.",
-      "idea": "Episodio de 'medicina con alma' cruzando con el Dr. Claudio Dubersarsky ('Resilientes', humanizacion del diagnostico) o el Dr. Luis Corrales (el cancer y el sentido de la vida)."
+      "que": "La longevidad, la salud hormonal y el 'bienestar real' dominan las redes en 2026, con una conversación creciente y más abierta sobre menopausia y cuidado integral del cuerpo.",
+      "alma": "Cuidar el cuerpo como casa del alma: el bienestar entendido como coherencia y conciencia, no como estética ni exigencia.",
+      "idea": "Episodio sobre cuerpo, hormonas y conciencia, cruzando con Gladys Sastre (longevidad y menopausia) o Saskia de Winter (consciencia aplicada)."
     }
   ]
 }
