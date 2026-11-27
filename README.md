@@ -24,6 +24,18 @@ La decisión nace de cruzar tres señales:
 4. **Pipeline de videos** (`/pipeline`) — lee los videos, transcribe, extrae momentos potentes y
    **matchea** cada momento con la oportunidad del invitado → sugiere el clip exacto. [roadmap]
 
+## 📊 Nuestras redes (métricas propias)
+Sección nueva del dashboard que mide el crecimiento del ecosistema (René, ESER, Casa Alma, Fundación Almas,
+Izlet, Dulce Antojos) y el estado de cada episodio. Se alimenta de `dashboard/metricas.json`, que se arma
+desde dos pestañas de la planilla:
+- **Metricas redes**: una fila por cuenta y por fecha (seguidores, publicaciones y, si están, alcance,
+  visualizaciones, interacciones y horas vistas de 28 días). Cada medición nueva suma un punto a la curva.
+- **Episodios**: una fila por episodio (dónde se grabó, carpeta de Drive, estado de producción, links a
+  YouTube / Instagram / Spotify / TikTok y métricas por video).
+
+Regenerar el JSON: exportar ambas pestañas a CSV y correr
+`python3 pipeline/build_metricas.py metricas_redes.csv episodios.csv`.
+
 ## Estructura del repo
 ```
 dashboard/            Vista del radar (index.html + radar.json + eser.png). Estático.

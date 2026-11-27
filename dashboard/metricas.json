@@ -1,0 +1,436 @@
+{
+  "actualizado": "27 nov 2026",
+  "cuentas": [
+    {
+      "cuenta": "René Boiero",
+      "plataforma": "Instagram",
+      "unidad": "René",
+      "handle": "@reneboiero",
+      "url": "https://www.instagram.com/reneboiero/",
+      "serie": [
+        {
+          "f": "2026-06-24",
+          "seg": 26000,
+          "pub": 1500,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-11-27",
+          "seg": 30500,
+          "pub": 1650,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        }
+      ]
+    },
+    {
+      "cuenta": "ESER Podcast",
+      "plataforma": "Instagram",
+      "unidad": "ESER",
+      "handle": "@eser_podcast",
+      "url": "https://www.instagram.com/eser_podcast/",
+      "serie": [
+        {
+          "f": "2026-11-27",
+          "seg": 399,
+          "pub": 4,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        }
+      ]
+    },
+    {
+      "cuenta": "René Boiero",
+      "plataforma": "YouTube",
+      "unidad": "René",
+      "handle": "@reneboiero3738",
+      "url": "https://www.youtube.com/@reneboiero3738",
+      "serie": [
+        {
+          "f": "2026-11-27",
+          "seg": 2250,
+          "pub": 210,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        }
+      ]
+    },
+    {
+      "cuenta": "René Boiero",
+      "plataforma": "TikTok",
+      "unidad": "René",
+      "handle": "@rene.boiero",
+      "url": "https://www.tiktok.com/@rene.boiero",
+      "serie": [
+        {
+          "f": "2026-11-27",
+          "seg": 435,
+          "pub": null,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        }
+      ]
+    },
+    {
+      "cuenta": "Casa Alma",
+      "plataforma": "Instagram",
+      "unidad": "Casa Alma",
+      "handle": "@casaalma_cordoba",
+      "url": "https://www.instagram.com/casaalma_cordoba/",
+      "serie": [
+        {
+          "f": "2026-11-27",
+          "seg": 1161,
+          "pub": 18,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        }
+      ]
+    },
+    {
+      "cuenta": "Fundación Almas",
+      "plataforma": "Instagram",
+      "unidad": "Fundación Almas",
+      "handle": "@fundacion_almas_argentina",
+      "url": "https://www.instagram.com/fundacion_almas_argentina/",
+      "serie": [
+        {
+          "f": "2026-11-27",
+          "seg": 414,
+          "pub": 13,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        }
+      ]
+    },
+    {
+      "cuenta": "ESER",
+      "plataforma": "Spotify",
+      "unidad": "ESER",
+      "handle": "Eser",
+      "url": "",
+      "serie": []
+    },
+    {
+      "cuenta": "Izlet Viajes",
+      "plataforma": "Instagram",
+      "unidad": "Izlet",
+      "handle": "",
+      "url": "",
+      "serie": []
+    },
+    {
+      "cuenta": "Dulce Antojos",
+      "plataforma": "Instagram",
+      "unidad": "Dulce Antojos",
+      "handle": "",
+      "url": "",
+      "serie": []
+    },
+    {
+      "cuenta": "René Boiero",
+      "plataforma": "Facebook",
+      "unidad": "René",
+      "handle": "/ReneBoiero",
+      "url": "https://www.facebook.com/ReneBoiero",
+      "serie": []
+    }
+  ],
+  "episodios": [
+    {
+      "n": "Victor Calderon",
+      "donde": "Mexico (Cap 1)",
+      "drive": "https://drive.google.com/drive/folders/1e6m3YlThk_Zi3rw4LggDl4cBswXCllc7",
+      "estado": "Material bruto",
+      "fpub": "",
+      "yt": "",
+      "ig": "",
+      "sp": "",
+      "tt": "",
+      "m": {},
+      "med": "",
+      "nota": ""
+    },
+    {
+      "n": "Gladys Sastre",
+      "donde": "Mexico (Cap 2)",
+      "drive": "https://drive.google.com/drive/folders/15Yi33btPQE3clpVZep17NK99JIRYe_Uz",
+      "estado": "Material bruto",
+      "fpub": "",
+      "yt": "",
+      "ig": "",
+      "sp": "",
+      "tt": "",
+      "m": {},
+      "med": "",
+      "nota": ""
+    },
+    {
+      "n": "Daniel Elbittar",
+      "donde": "Mexico (Cap 3)",
+      "drive": "https://drive.google.com/drive/folders/17KmJHICRrs6PKcCVM0oKMQrPN5kCXawX",
+      "estado": "Material bruto",
+      "fpub": "",
+      "yt": "",
+      "ig": "",
+      "sp": "",
+      "tt": "",
+      "m": {},
+      "med": "",
+      "nota": ""
+    },
+    {
+      "n": "Alicia Jaziz",
+      "donde": "Mexico (Cap 4)",
+      "drive": "https://drive.google.com/drive/folders/1cLKy1mj29Z7m8UAoqutdDhDfz8FjxUxj",
+      "estado": "Material bruto",
+      "fpub": "",
+      "yt": "",
+      "ig": "",
+      "sp": "",
+      "tt": "",
+      "m": {},
+      "med": "",
+      "nota": ""
+    },
+    {
+      "n": "Jesus Elbittar (a confirmar)",
+      "donde": "Mexico (Cap 5)",
+      "drive": "https://drive.google.com/drive/folders/1kU9rDkPDJDh4JmIaOiV_ZNs_04jf_cUr",
+      "estado": "Material bruto",
+      "fpub": "",
+      "yt": "",
+      "ig": "",
+      "sp": "",
+      "tt": "",
+      "m": {},
+      "med": "",
+      "nota": ""
+    },
+    {
+      "n": "Quetty Pasquel",
+      "donde": "Mexico (Cap 6)",
+      "drive": "https://drive.google.com/drive/folders/16qJ7n-Zcpk_cE0qtwSFNjB35-YZt1VNs",
+      "estado": "Material bruto",
+      "fpub": "",
+      "yt": "",
+      "ig": "",
+      "sp": "",
+      "tt": "",
+      "m": {},
+      "med": "",
+      "nota": ""
+    },
+    {
+      "n": "Maribel Barberena",
+      "donde": "Mexico (Cap 7)",
+      "drive": "https://drive.google.com/drive/folders/1VYx2N4VE38kcxiEhgkWXpUVEIiyfh-C_",
+      "estado": "Material bruto",
+      "fpub": "",
+      "yt": "",
+      "ig": "",
+      "sp": "",
+      "tt": "",
+      "m": {},
+      "med": "",
+      "nota": ""
+    },
+    {
+      "n": "Araceli Ortega",
+      "donde": "Mexico (Cap 8)",
+      "drive": "https://drive.google.com/drive/folders/1i39JFNvbIu7gw7emto0po8QdjrtmdsaM",
+      "estado": "Material bruto",
+      "fpub": "",
+      "yt": "",
+      "ig": "",
+      "sp": "",
+      "tt": "",
+      "m": {},
+      "med": "",
+      "nota": ""
+    },
+    {
+      "n": "Tati Ballesteros",
+      "donde": "Sesiones previas",
+      "drive": "https://drive.google.com/file/d/14iHNpLlu0KOUWUmfqYsxzYFskxTKWtaL/view",
+      "estado": "A confirmar",
+      "fpub": "",
+      "yt": "",
+      "ig": "",
+      "sp": "",
+      "tt": "",
+      "m": {},
+      "med": "",
+      "nota": ""
+    },
+    {
+      "n": "Mary Munive",
+      "donde": "Sesiones previas",
+      "drive": "https://drive.google.com/file/d/1CvHxGxd9UXIMXVRc6nWyCkyRo48p39K0/view",
+      "estado": "A confirmar",
+      "fpub": "",
+      "yt": "",
+      "ig": "",
+      "sp": "",
+      "tt": "",
+      "m": {},
+      "med": "",
+      "nota": ""
+    },
+    {
+      "n": "Pilar Cisneros Gallo",
+      "donde": "Sesiones previas",
+      "drive": "https://drive.google.com/file/d/17b8t9wtxy7CMwmDiQO7_omIEtYAowmvu/view",
+      "estado": "A confirmar",
+      "fpub": "",
+      "yt": "",
+      "ig": "",
+      "sp": "",
+      "tt": "",
+      "m": {},
+      "med": "",
+      "nota": ""
+    },
+    {
+      "n": "Dr. Luis Corrales",
+      "donde": "Sesiones previas",
+      "drive": "https://drive.google.com/file/d/18JHNE_7Td7puBIBvjM_GT5YWGWaXwt-j/view",
+      "estado": "A confirmar",
+      "fpub": "",
+      "yt": "",
+      "ig": "",
+      "sp": "",
+      "tt": "",
+      "m": {},
+      "med": "",
+      "nota": ""
+    },
+    {
+      "n": "Norval Calvo",
+      "donde": "Sesiones previas",
+      "drive": "https://drive.google.com/file/d/1cFFQENZL56Pa6irRamTCtKNBoxh9LV4n/view",
+      "estado": "A confirmar",
+      "fpub": "",
+      "yt": "",
+      "ig": "",
+      "sp": "",
+      "tt": "",
+      "m": {},
+      "med": "",
+      "nota": ""
+    },
+    {
+      "n": "Ana Cristina Rivas y Otto Castro",
+      "donde": "Sesiones previas",
+      "drive": "https://drive.google.com/file/d/1CjxeIoMd_-PqO3aan_N2tuIR_7pt-SAK/view",
+      "estado": "A confirmar",
+      "fpub": "",
+      "yt": "",
+      "ig": "",
+      "sp": "",
+      "tt": "",
+      "m": {},
+      "med": "",
+      "nota": ""
+    },
+    {
+      "n": "Ana Antic",
+      "donde": "Sesiones previas",
+      "drive": "https://drive.google.com/file/d/1qbQ7lDC1w3x1Okf5jo6yMiDFjB0aT168/view",
+      "estado": "A confirmar",
+      "fpub": "",
+      "yt": "",
+      "ig": "",
+      "sp": "",
+      "tt": "",
+      "m": {},
+      "med": "",
+      "nota": ""
+    },
+    {
+      "n": "Ines Sheero",
+      "donde": "Sesiones previas",
+      "drive": "",
+      "estado": "A confirmar",
+      "fpub": "",
+      "yt": "",
+      "ig": "",
+      "sp": "",
+      "tt": "",
+      "m": {},
+      "med": "",
+      "nota": ""
+    },
+    {
+      "n": "Kike Santander",
+      "donde": "Sesiones previas",
+      "drive": "",
+      "estado": "A confirmar",
+      "fpub": "",
+      "yt": "",
+      "ig": "",
+      "sp": "",
+      "tt": "",
+      "m": {},
+      "med": "",
+      "nota": ""
+    },
+    {
+      "n": "Nicolas Coronado",
+      "donde": "Sesiones previas",
+      "drive": "",
+      "estado": "A confirmar",
+      "fpub": "",
+      "yt": "",
+      "ig": "",
+      "sp": "",
+      "tt": "",
+      "m": {},
+      "med": "",
+      "nota": ""
+    },
+    {
+      "n": "Joaquin de Luz",
+      "donde": "Sesiones previas",
+      "drive": "",
+      "estado": "A confirmar",
+      "fpub": "",
+      "yt": "",
+      "ig": "",
+      "sp": "",
+      "tt": "",
+      "m": {},
+      "med": "",
+      "nota": ""
+    },
+    {
+      "n": "Mariana Asan",
+      "donde": "Sesiones previas",
+      "drive": "",
+      "estado": "A confirmar",
+      "fpub": "",
+      "yt": "",
+      "ig": "",
+      "sp": "",
+      "tt": "",
+      "m": {},
+      "med": "",
+      "nota": ""
+    }
+  ]
+}

@@ -340,6 +340,66 @@ section{margin-block:10px 34px}
 @media (prefers-reduced-motion:reduce){
   .portal .sweep,.portal .glow,.card.hot::before,.card.hot .live .pulse{animation:none}
 }
+
+/* ============ 📊 NUESTRAS REDES (métricas propias) ============ */
+.redes{margin:34px 0 40px}
+.redes .rsub{color:var(--muted);max-width:70ch;margin:-6px 0 18px;font-size:.96rem}
+.rtabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.rtab{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.06em;cursor:pointer;color:var(--muted);
+  background:var(--glass);border:1px solid var(--line);padding:7px 13px;border-radius:999px}
+.rtab[aria-pressed="true"]{color:var(--ink);background:linear-gradient(100deg,var(--gold2),var(--gold));border-color:transparent;font-weight:700}
+.rkpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
+.acc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.acc{position:relative;background:var(--glass);border:1px solid var(--line);border-radius:16px;padding:14px 15px 12px;
+  backdrop-filter:blur(8px);min-width:0;display:flex;flex-direction:column;gap:6px}
+.acc .top{display:flex;align-items:center;gap:10px;min-width:0}
+.acc .pf{flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font-family:var(--f-mono);
+  font-weight:700;font-size:.66rem;color:var(--ink)}
+.acc .who{min-width:0}
+.acc .who b{display:block;font-family:var(--f-display);font-size:1rem;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.acc .who a,.acc .who span{font-family:var(--f-mono);font-size:.68rem;color:var(--muted)}
+.acc .unit{margin-left:auto;flex:none;font-family:var(--f-mono);font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:3px 7px}
+.acc .big{display:flex;align-items:baseline;gap:10px;margin-top:4px}
+.acc .big .n{font-family:var(--f-display);font-weight:800;font-size:1.9rem;line-height:1;font-variant-numeric:tabular-nums}
+.acc .big .l{font-family:var(--f-mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.delta{font-family:var(--f-mono);font-size:.72rem;font-weight:700;padding:2px 7px;border-radius:999px}
+.delta.up{color:#9ff0c0;background:rgba(111,213,154,.12)} .delta.down{color:#ffb4a0;background:rgba(255,130,100,.12)}
+.delta.flat{color:var(--muted);background:rgba(157,178,198,.1)}
+.acc .meta2{font-family:var(--f-mono);font-size:.66rem;color:var(--faint)}
+.acc .pend{font-size:.8rem;color:var(--muted);font-style:italic}
+.spark{width:100%;height:46px;display:block;overflow:visible}
+.spark .ln{fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.spark .ar{opacity:.14}
+.spark .pt{stroke:var(--space);stroke-width:2}
+.spark .hit{fill:transparent;cursor:default}
+.rtip{position:fixed;z-index:80;pointer-events:none;background:rgba(7,11,22,.95);border:1px solid var(--line2);border-radius:10px;
+  padding:7px 10px;font-family:var(--f-mono);font-size:.7rem;color:var(--fg);opacity:0;transition:opacity .12s;white-space:nowrap}
+.rtip b{color:var(--cyan2)}
+/* pipeline de episodios */
+.pipe{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:4px 0 16px}
+.pipe .st{position:relative;background:var(--glass);border:1px solid var(--line);padding:12px 12px 10px;min-width:0;cursor:pointer;text-align:left;color:var(--fg)}
+.pipe .st:first-child{border-radius:14px 4px 4px 14px} .pipe .st:last-child{border-radius:4px 14px 14px 4px}
+.pipe .st .n{font-family:var(--f-display);font-weight:800;font-size:1.6rem;line-height:1}
+.pipe .st .l{font-family:var(--f-mono);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.pipe .st .bar{position:absolute;left:0;right:0;bottom:0;height:3px;border-radius:0 0 3px 3px}
+.pipe .st[aria-pressed="true"]{border-color:var(--line2);background:var(--glass2)}
+.etable{width:100%;border-collapse:separate;border-spacing:0;font-size:.86rem}
+.etable th{font-family:var(--f-mono);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);
+  text-align:left;font-weight:400;padding:8px 10px;border-bottom:1px solid var(--line2)}
+.etable td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+.etable td.num{font-family:var(--f-mono);text-align:right;font-variant-numeric:tabular-nums;color:var(--muted)}
+.etable th.num{text-align:right}
+.etable tr:hover td{background:rgba(91,210,240,.04)}
+.etable .inv b{font-weight:600} .etable .inv span{display:block;font-family:var(--f-mono);font-size:.64rem;color:var(--faint)}
+.est{font-family:var(--f-mono);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:999px;white-space:nowrap;border:1px solid}
+.lks{display:flex;gap:5px;flex-wrap:wrap}
+.lk2{font-family:var(--f-mono);font-size:.62rem;font-weight:700;padding:3px 7px;border-radius:7px;border:1px solid var(--line2);color:var(--fg)}
+.lk2.off{opacity:.25;pointer-events:none}
+.etwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--glass);backdrop-filter:blur(8px)}
+.rnote{color:var(--faint);font-size:.78rem;margin-top:10px}
+@media (max-width:900px){ .acc-grid{grid-template-columns:repeat(2,1fr)} .rkpis{grid-template-columns:repeat(2,1fr)} .pipe{grid-template-columns:repeat(3,1fr)} .pipe .st{border-radius:10px!important} }
+@media (max-width:560px){ .acc-grid{grid-template-columns:1fr} .pipe{grid-template-columns:repeat(2,1fr)} .acc .unit{display:none} }
 </style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -384,6 +444,30 @@ section{margin-block:10px 34px}
     (🔥), quién tiene potencial activable (👀) y quién está en reposo (💤). Las tarjetas más grandes
     y encendidas son las olas que conviene mover ya.</p>
 
+
+  <section class="redes" id="redes">
+    <div class="shead"><h2>📊 Nuestras redes</h2><span class="rule"></span><span class="tag" id="r-when">—</span></div>
+    <p class="rsub">Cómo crecen las cuentas del ecosistema y en qué punto está cada episodio de ESER. Se alimenta de las pestañas
+      <b>«Metricas redes»</b> y <b>«Episodios»</b> de la planilla: cada medición nueva suma un punto a la curva.</p>
+    <div class="rtabs" id="rtabs">
+      <button class="rtab" data-v="cuentas" aria-pressed="true">Cuentas</button>
+      <button class="rtab" data-v="episodios" aria-pressed="false">Episodios</button>
+    </div>
+    <div id="r-cuentas">
+      <div class="rkpis">
+        <div class="kpi cyan"><div class="n" id="rk-aud">—</div><div class="l">Audiencia total</div></div>
+        <div class="kpi"><div class="n" id="rk-cre">—</div><div class="l">Crecimiento (cuentas con historial)</div></div>
+        <div class="kpi gold"><div class="n" id="rk-yt">—</div><div class="l">Suscriptores YouTube</div></div>
+        <div class="kpi"><div class="n" id="rk-acc">—</div><div class="l">Cuentas medidas</div></div>
+      </div>
+      <div class="acc-grid" id="acc-grid"></div>
+    </div>
+    <div id="r-episodios" hidden>
+      <div class="pipe" id="pipe"></div>
+      <div class="etwrap"><table class="etable" id="etable"></table></div>
+    </div>
+    <p class="rnote" id="r-note"></p>
+  </section>
   <section class="trends">
     <div class="ticker-wrap" id="ticker-wrap">
       <span class="ticker-tag"><span class="lv"></span>Lo que se busca hoy</span>
@@ -449,6 +533,7 @@ section{margin-block:10px 34px}
   </div>
 </div>
 
+<script id="seedmetricas" type="application/json">{}</script>
 <script id="seed" type="application/json">{
  "fecha": "13 oct 2026",
  "guests": [
@@ -867,7 +952,7 @@ var FECHA = SEED.fecha || "—";
 
 /* ---------- utilidades ---------- */
 var norm = function(s){return (s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");};
-var FLAGS = {"espana":"🇪🇸","españa":"🇪🇸","costa rica":"🇨🇷","argentina":"🇦🇷","colombia":"🇨🇴","israel":"🇮🇱"};
+var FLAGS = {"espana":"🇪🇸","españa":"🇪🇸","costa rica":"🇨🇷","argentina":"🇦🇷","colombia":"🇨🇴","israel":"🇮🇱","mexico":"🇲🇽","venezuela":"🇻🇪","venezuela / mexico":"🇻🇪"};
 function flag(p){return FLAGS[norm(p)]||"✦";}
 
 function hash(s){var h=0;s=s||"";for(var i=0;i<s.length;i++){h=(h<<5)-h+s.charCodeAt(i);h|=0;}return Math.abs(h);}
@@ -1072,6 +1157,104 @@ function renderTicker(){
 }
 renderTicker();
 
+
+/* ---------- 📊 Nuestras redes ---------- */
+var MET={}; try{MET=JSON.parse(document.getElementById('seedmetricas').textContent)||{};}catch(e){MET={};}
+var PLAT={Instagram:{ab:"IG",bg:"linear-gradient(135deg,#f0c46b,#ff9a42)",c:"#ffc58a"},
+  YouTube:{ab:"YT",bg:"linear-gradient(135deg,#ff8a8a,#ff5a5a)",c:"#ff9d9d"},
+  TikTok:{ab:"TT",bg:"linear-gradient(135deg,#9fe9ff,#ff7bbf)",c:"#9fe9ff"},
+  Spotify:{ab:"SP",bg:"linear-gradient(135deg,#bfe9c9,#6fd59a)",c:"#9ff0c0"},
+  Facebook:{ab:"FB",bg:"linear-gradient(135deg,#bcc5ff,#8b9cff)",c:"#bcc5ff"},
+  LinkedIn:{ab:"IN",bg:"linear-gradient(135deg,#9fe9ff,#5bd2f0)",c:"#9fe9ff"}};
+var ESTADOS=[["Material bruto","#9db2c6"],["En edicion","#8b9cff"],["Listo para publicar","#f0c46b"],["Publicado","#6fd59a"],["A confirmar","#657a8f"]];
+var rview="cuentas", pfilter=null;
+function nfmt(n){ if(n==null||isNaN(n)) return "—"; if(n>=1e6) return (n/1e6).toFixed(n>=1e7?0:1).replace(".",",")+" M";
+  if(n>=1e4) return (n/1e3).toFixed(n>=1e5?0:1).replace(".",",")+" k"; return Math.round(n).toLocaleString("es-AR"); }
+function fdate(s){ if(!s) return ""; var m=String(s).match(/(\d{4})-(\d{2})-(\d{2})/); if(!m) return s;
+  var M=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"]; return (+m[3])+" "+M[+m[2]-1]+" "+m[1]; }
+function serie(a){ return (Array.isArray(a.serie)?a.serie:[]).filter(function(p){return p&&p.seg!=null&&p.seg!=="";})
+  .sort(function(x,y){return x.f<y.f?-1:1;}); }
+function deltaHTML(s){ if(s.length<2) return '<span class="delta flat">1ª medición</span>';
+  var a=s[s.length-2].seg,b=s[s.length-1].seg,d=b-a,pc=a?d/a*100:0;
+  var cls=d>0?"up":(d<0?"down":"flat"), sg=d>0?"+":"";
+  return '<span class="delta '+cls+'" title="vs '+esc(fdate(s[s.length-2].f))+'">'+sg+nfmt(Math.abs(d)).replace(/^/,d<0?"−":"")+' · '+sg+pc.toFixed(1).replace(".",",")+'%</span>'; }
+function sparkSVG(s,color){
+  if(s.length<2) return '';
+  var W=300,H=46,P=4, xs=s.map(function(p){return Date.parse(p.f);}), ys=s.map(function(p){return +p.seg;});
+  var x0=Math.min.apply(null,xs),x1=Math.max.apply(null,xs),y0=Math.min.apply(null,ys),y1=Math.max.apply(null,ys);
+  if(y1===y0){y1+=1;y0-=1;}
+  var X=function(v){return P+(x1===x0?0.5:(v-x0)/(x1-x0))*(W-2*P);}, Y=function(v){return H-P-(v-y0)/(y1-y0)*(H-2*P);};
+  var pts=s.map(function(p,i){return [X(xs[i]),Y(ys[i])];});
+  var d=pts.map(function(q,i){return (i?"L":"M")+q[0].toFixed(1)+" "+q[1].toFixed(1);}).join(" ");
+  var area=d+" L"+pts[pts.length-1][0].toFixed(1)+" "+H+" L"+pts[0][0].toFixed(1)+" "+H+" Z";
+  var dots=pts.map(function(q,i){var last=i===pts.length-1;
+    return '<circle class="pt" cx="'+q[0].toFixed(1)+'" cy="'+q[1].toFixed(1)+'" r="'+(last?4.5:3)+'" fill="'+color+'"/>'
+     +'<circle class="hit" cx="'+q[0].toFixed(1)+'" cy="'+q[1].toFixed(1)+'" r="12" data-tip="'+esc(fdate(s[i].f))+' · <b>'+nfmt(+s[i].seg)+'</b>"/>';}).join("");
+  return '<svg class="spark" viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" role="img" aria-label="Evolución de seguidores">'
+    +'<path class="ar" d="'+area+'" fill="'+color+'"/><path class="ln" d="'+d+'" stroke="'+color+'"/>'+dots+'</svg>';
+}
+function accHTML(a){
+  var pl=PLAT[a.plataforma]||{ab:"✦",bg:"var(--glass2)",c:"#9fe9ff"}, s=serie(a), last=s[s.length-1];
+  var lbl=a.plataforma==="YouTube"?"suscriptores":(a.plataforma==="Spotify"?"seguidores del show":"seguidores");
+  var handle=a.url?'<a href="'+esc(a.url)+'" target="_blank" rel="noopener">'+esc(a.handle||a.url)+'</a>':'<span>'+esc(a.handle||"handle a confirmar")+'</span>';
+  var body = last
+    ? '<div class="big"><span class="n">'+nfmt(+last.seg)+'</span><span class="l">'+lbl+'</span>'+deltaHTML(s)+'</div>'
+      +sparkSVG(s,pl.c)
+      +'<div class="meta2">'+(last.pub!=null&&last.pub!==""?esc(String(last.pub))+' publicaciones · ':'')+'medido '+esc(fdate(last.f))+'</div>'
+    : '<div class="pend">Sin medición todavía — completar en la planilla.</div>';
+  return '<article class="acc"><div class="top"><span class="pf" style="background:'+pl.bg+'">'+pl.ab+'</span>'
+    +'<div class="who"><b>'+esc(a.cuenta)+'</b>'+handle+'</div><span class="unit">'+esc(a.unidad||"")+'</span></div>'+body+'</article>';
+}
+function renderCuentas(){
+  var C=Array.isArray(MET.cuentas)?MET.cuentas:[];
+  var conDatos=C.filter(function(a){return serie(a).length;});
+  var tot=0,prev=0,comp=0,yt=null;
+  conDatos.forEach(function(a){var s=serie(a); tot+=+s[s.length-1].seg;
+    if(s.length>1){prev+=+s[s.length-2].seg; comp+=+s[s.length-1].seg;}
+    if(a.plataforma==="YouTube"&&yt==null) yt=+s[s.length-1].seg;});
+  set("rk-aud",nfmt(tot)); set("rk-yt",yt==null?"—":nfmt(yt)); set("rk-acc",conDatos.length+" / "+C.length);
+  set("rk-cre",prev?((comp-prev>=0?"+":"")+((comp-prev)/prev*100).toFixed(1).replace(".",",")+"%"):"—");
+  var order=C.slice().sort(function(a,b){var sa=serie(a),sb=serie(b);
+    var va=sa.length?+sa[sa.length-1].seg:-1, vb=sb.length?+sb[sb.length-1].seg:-1; return vb-va;});
+  document.getElementById("acc-grid").innerHTML=order.length?order.map(accHTML).join(""):'<p class="empty">Todavía no hay cuentas cargadas.</p>';
+}
+function lk(lbl,u){ return '<a class="lk2'+(u?'':' off')+'" href="'+esc(u||"#")+'" target="_blank" rel="noopener" title="'+lbl+'">'+lbl+'</a>'; }
+function colEstado(e){ for(var i=0;i<ESTADOS.length;i++){ if(norm(ESTADOS[i][0])===norm(e)) return ESTADOS[i][1]; } return "#657a8f"; }
+function renderEpisodios(){
+  var E=Array.isArray(MET.episodios)?MET.episodios:[];
+  document.getElementById("pipe").innerHTML=ESTADOS.map(function(st){
+    var n=E.filter(function(e){return norm(e.estado)===norm(st[0]);}).length;
+    return '<button class="st" data-e="'+esc(st[0])+'" aria-pressed="'+(pfilter===st[0])+'"><div class="n" style="color:'+st[1]+'">'+n+'</div>'
+      +'<div class="l">'+esc(st[0])+'</div><span class="bar" style="background:'+st[1]+'"></span></button>';}).join("");
+  document.querySelectorAll("#pipe .st").forEach(function(b){ b.addEventListener("click",function(){
+    pfilter = pfilter===b.dataset.e?null:b.dataset.e; renderEpisodios(); });});
+  var L=E.filter(function(e){return !pfilter||norm(e.estado)===norm(pfilter);});
+  var rows=L.map(function(e){ var m=e.m||{}, c=colEstado(e.estado);
+    return '<tr><td class="inv"><b>'+esc(e.n)+'</b><span>'+esc(e.donde||"")+(e.fpub?' · publicado '+esc(fdate(e.fpub)):'')+'</span></td>'
+      +'<td><span class="est" style="color:'+c+';border-color:'+c+'55">'+esc(e.estado||"—")+'</span></td>'
+      +'<td><div class="lks">'+lk("Drive",e.drive)+lk("YT",e.yt)+lk("IG",e.ig)+lk("SP",e.sp)+lk("TT",e.tt)+'</div></td>'
+      +'<td class="num">'+(m.vyt!=null?nfmt(m.vyt):"—")+'</td><td class="num">'+(m.vig!=null?nfmt(m.vig):"—")+'</td>'
+      +'<td class="num">'+(m.lig!=null||m.lyt!=null?nfmt((+m.lig||0)+(+m.lyt||0)):"—")+'</td>'
+      +'<td class="num">'+(m.shig!=null?nfmt(m.shig):"—")+'</td><td class="num">'+(m.rsp!=null?nfmt(m.rsp):"—")+'</td></tr>';}).join("");
+  document.getElementById("etable").innerHTML='<thead><tr><th>Invitado</th><th>Estado</th><th>Links</th><th class="num">Vistas YT</th>'
+    +'<th class="num">Vistas IG</th><th class="num">Me gusta</th><th class="num">Compartidos</th><th class="num">Spotify</th></tr></thead><tbody>'
+    +(rows||'<tr><td colspan="8" class="empty">Nada en este estado.</td></tr>')+'</tbody>';
+}
+function renderRedes(){
+  set("r-when",MET.actualizado?("medido "+MET.actualizado):"sin mediciones");
+  document.getElementById("r-cuentas").hidden = rview!=="cuentas";
+  document.getElementById("r-episodios").hidden = rview!=="episodios";
+  renderCuentas(); renderEpisodios();
+  document.getElementById("r-note").innerHTML='<b>Cómo se carga:</b> una fila por cuenta y por fecha en «Metricas redes» (seguidores, publicaciones y, si los tenés, alcance e interacciones de 28 días). En «Episodios», el estado y los links de cada video publicado; las métricas por video se completan desde YouTube Studio, Instagram y Spotify for Creators.';
+}
+document.querySelectorAll("#rtabs .rtab").forEach(function(b){ b.addEventListener("click",function(){
+  rview=b.dataset.v; document.querySelectorAll("#rtabs .rtab").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false");}); renderRedes(); });});
+(function(){ var tip=document.createElement("div"); tip.className="rtip"; document.body.appendChild(tip);
+  document.addEventListener("mouseover",function(e){ var h=e.target.closest&&e.target.closest(".hit"); if(!h) return; tip.innerHTML=h.getAttribute("data-tip"); tip.style.opacity=1; });
+  document.addEventListener("mousemove",function(e){ if(tip.style.opacity==="1"){ tip.style.left=(e.clientX+14)+"px"; tip.style.top=(e.clientY-34)+"px"; } });
+  document.addEventListener("mouseout",function(e){ if(e.target.closest&&e.target.closest(".hit")) tip.style.opacity=0; });
+})();
+renderRedes();
 /* ---------- KPIs + init ---------- */
 function initAll(){
   var grab=DATA.filter(function(g){return g.e==="grab";}).length;
@@ -1098,6 +1281,9 @@ function set(id,v){var el=document.getElementById(id); if(el) el.textContent=v;}
 function pull(){
   fetch('./radar.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(j){
     if(j && Array.isArray(j.guests) && j.guests.length){ DATA=j.guests; if(j.fecha) FECHA=j.fecha; initAll(); }
+  }).catch(function(){});
+  fetch('./metricas.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(j){
+    if(j && (Array.isArray(j.cuentas)||Array.isArray(j.episodios))){ MET=j; renderRedes(); }
   }).catch(function(){});
   fetch('./tendencias.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(j){
     if(j && Array.isArray(j.temas) && j.temas.length){ TREND=j; TEMAS=j.temas; renderTrends(); }
