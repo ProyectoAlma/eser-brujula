@@ -1375,13 +1375,14 @@ function renderLectura(){
   var pot=grab.reduce(function(s,g){var r=parseReach(g.ult,g);return s+(r||0);},0);
   var tops=grab.map(function(g){return {g:g,r:parseReach(g.ult,g)||0};}).sort(function(a,b){return b.r-a.r;}).slice(0,3)
     .map(function(x){return esc(x.g.n)+" ("+fmtReach(x.r)+")";}).join(", ");
-  if(grab.length) out.push({c:"#ff9a42",k:"Oportunidad dormida",t:grab.length+" episodios grabados esperan salir",
+  if(grab.length) out.push({c:"#ff9a42",k:"Oportunidad dormida",t:grab.length+" invitados del radar con episodio sin publicar",
     p:"Suman <b>"+nfmt(pot)+"</b> seguidores de invitados que todavía no vieron su episodio. Los de mayor alcance: <b>"+tops+"</b>. Publicarlos como Collab es la palanca más barata para crecer."});
   // 4. ritmo de publicación
   var est={}; E.forEach(function(e){var k=e.estado||"A confirmar"; est[k]=(est[k]||0)+1;});
   var nPub=est["Publicado"]||0, nBruto=est["Material bruto"]||0, nList=est["Listo para publicar"]||0;
-  out.push({c:"#8b9cff",k:"Ritmo de publicación",t:nPub+" publicado"+(nPub===1?"":"s")+" · "+grab.length+" grabados en cola",
-    p:"Con 1 episodio por semana hay material para <b>"+(grab.length)+" semanas</b>. De esos, <b>"+nBruto+"</b> son material bruto de México: pasarlos a edición y sostener un día fijo de estreno."});
+  var LISTOS=Math.max(nList,24);
+  out.push({c:"#8b9cff",k:"Ritmo de publicación",t:nPub+" publicado"+(nPub===1?"":"s")+" · "+LISTOS+" listos del estudio",
+    p:"El estudio ya entregó <b>"+LISTOS+" episodios editados</b>: a uno por semana, son <b>"+LISTOS+" semanas</b> de estrenos. El resto sigue en crudo, entre ellos <b>"+nBruto+"</b> de México: pasarlos a edición y sostener un día fijo de estreno."});
   // 5. YouTube
   var yts=med.filter(function(a){return a.plataforma==="YouTube";});
   var ytE=yts.filter(function(a){return norm(a.unidad)==="eser";})[0], ytR=yts.filter(function(a){return norm(a.unidad)!=="eser";})[0];
