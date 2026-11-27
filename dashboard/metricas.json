@@ -179,6 +179,24 @@
       "handle": "/ReneBoiero",
       "url": "https://www.facebook.com/ReneBoiero",
       "serie": []
+    },
+    {
+      "cuenta": "ESER",
+      "plataforma": "YouTube",
+      "unidad": "ESER",
+      "handle": "@Eser_podcast",
+      "url": "https://www.youtube.com/@Eser_podcast",
+      "serie": [
+        {
+          "f": "2026-11-27",
+          "seg": 56,
+          "pub": 1,
+          "alc": null,
+          "vis": 346,
+          "int": null,
+          "hrs": 66
+        }
+      ]
     }
   ],
   "episodios": [
@@ -426,11 +444,14 @@
       "drive": "",
       "estado": "Publicado",
       "fpub": "2026-11-25",
-      "yt": "",
+      "yt": "https://www.youtube.com/watch?v=WfetkCbH1sI",
       "ig": "",
       "sp": "https://open.spotify.com/episode/6yQoms2fEnccjyxmOOAukt",
       "tt": "",
       "m": {
+        "vyt": 347,
+        "lyt": 34,
+        "cyt": 4,
         "rsp": 32
       },
       "med": "2026-11-27",

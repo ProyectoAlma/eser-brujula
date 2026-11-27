@@ -1383,10 +1383,14 @@ function renderLectura(){
   out.push({c:"#8b9cff",k:"Ritmo de publicación",t:nPub+" publicado"+(nPub===1?"":"s")+" · "+grab.length+" grabados en cola",
     p:"Con 1 episodio por semana hay material para <b>"+(grab.length)+" semanas</b>. De esos, <b>"+nBruto+"</b> son material bruto de México: pasarlos a edición y sostener un día fijo de estreno."});
   // 5. YouTube
-  var yt=med.filter(function(a){return a.plataforma==="YouTube";})[0];
-  var enYT=E.filter(function(e){return e.yt;}).length;
-  if(yt){ var ys=serie(yt); out.push({c:"#ff9d9d",k:"YouTube",t:nfmt(+ys[ys.length-1].seg)+" suscriptores · "+enYT+" episodios de ESER",
-    p:enYT?"Seguir subiendo cada episodio completo con capítulos y 3-4 Shorts.":"ESER todavía no está en el canal. Subir el episodio completo + Shorts de cada invitado convierte el canal en la <b>biblioteca</b> del podcast."}); }
+  var yts=med.filter(function(a){return a.plataforma==="YouTube";});
+  var ytE=yts.filter(function(a){return norm(a.unidad)==="eser";})[0], ytR=yts.filter(function(a){return norm(a.unidad)!=="eser";})[0];
+  var epYT=E.filter(function(e){return e.yt;});
+  if(ytE){ var es=serie(ytE), ev=epYT[0]&&epYT[0].m&&epYT[0].m.vyt;
+    out.push({c:"#ff9d9d",k:"YouTube",t:"Canal ESER: "+nfmt(+es[es.length-1].seg)+" suscriptores con "+epYT.length+" episodio",
+      p:(ev?"El episodio publicado lleva <b>"+nfmt(ev)+" vistas</b>. ":"")+"El canal de René suma <b>"+(ytR?nfmt(+serie(ytR)[serie(ytR).length-1].seg):"—")+"</b>: anunciar cada estreno de ESER en el canal de René y con Shorts es la forma más rápida de pasarle audiencia."});
+  } else if(ytR){ var ys=serie(ytR); out.push({c:"#ff9d9d",k:"YouTube",t:nfmt(+ys[ys.length-1].seg)+" suscriptores · "+epYT.length+" episodios de ESER",
+    p:"ESER todavía no está en YouTube. Subir el episodio completo + Shorts convierte el canal en la <b>biblioteca</b> del podcast."}); }
   // 6. datos faltantes
   var falt=C.filter(function(a){return !serie(a).length;});
   out.push({c:"#9fe9ff",k:"Datos a completar",t:falt.length?(falt.length===1?"1 red sin medición":falt.length+" redes sin medición"):"Todas las redes medidas",
