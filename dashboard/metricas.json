@@ -123,24 +123,44 @@
       "plataforma": "Spotify",
       "unidad": "ESER",
       "handle": "Eser",
-      "url": "",
+      "url": "https://open.spotify.com/show/5caTudamn1fCZ377elSXKU",
       "serie": []
     },
     {
       "cuenta": "Izlet Viajes",
       "plataforma": "Instagram",
       "unidad": "Izlet",
-      "handle": "",
-      "url": "",
-      "serie": []
+      "handle": "@izlet_viajes",
+      "url": "https://www.instagram.com/izlet_viajes/",
+      "serie": [
+        {
+          "f": "2026-11-27",
+          "seg": 1242,
+          "pub": 467,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        }
+      ]
     },
     {
-      "cuenta": "Dulce Antojos",
+      "cuenta": "Dulce Antojo",
       "plataforma": "Instagram",
-      "unidad": "Dulce Antojos",
-      "handle": "",
-      "url": "",
-      "serie": []
+      "unidad": "Dulce Antojo",
+      "handle": "@dulceantojopasteleria24",
+      "url": "https://www.instagram.com/dulceantojopasteleria24/",
+      "serie": [
+        {
+          "f": "2026-11-27",
+          "seg": 369,
+          "pub": 210,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        }
+      ]
     },
     {
       "cuenta": "René Boiero",
@@ -394,15 +414,15 @@
       "n": "Nicolas Coronado",
       "donde": "Sesiones previas",
       "drive": "",
-      "estado": "A confirmar",
-      "fpub": "",
+      "estado": "Publicado",
+      "fpub": "2026-11-25",
       "yt": "",
       "ig": "",
-      "sp": "",
+      "sp": "https://open.spotify.com/episode/6yQoms2fEnccjyxmOOAukt",
       "tt": "",
       "m": {},
       "med": "",
-      "nota": ""
+      "nota": "Ep. 01 en Spotify"
     },
     {
       "n": "Joaquin de Luz",
