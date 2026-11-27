@@ -1389,7 +1389,7 @@ function renderLectura(){
     p:enYT?"Seguir subiendo cada episodio completo con capítulos y 3-4 Shorts.":"ESER todavía no está en el canal. Subir el episodio completo + Shorts de cada invitado convierte el canal en la <b>biblioteca</b> del podcast."}); }
   // 6. datos faltantes
   var falt=C.filter(function(a){return !serie(a).length;});
-  out.push({c:"#9fe9ff",k:"Datos a completar",t:falt.length?falt.length+" redes sin medición":"Todas las redes medidas",
+  out.push({c:"#9fe9ff",k:"Datos a completar",t:falt.length?(falt.length===1?"1 red sin medición":falt.length+" redes sin medición"):"Todas las redes medidas",
     p:falt.length?"Faltan: <b>"+falt.map(function(a){return esc(a.cuenta)+" · "+esc(a.plataforma);}).join(", ")+"</b>. Cargarlas en «Metricas redes» completa la foto.":"La foto del ecosistema está completa."});
   el.innerHTML=out.map(function(x){return '<article class="lcard" style="--l-c:'+x.c+'"><div class="k">'+x.k+'</div><div class="t">'+x.t+'</div><p>'+x.p+'</p></article>';}).join("");
 }

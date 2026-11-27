@@ -124,7 +124,17 @@
       "unidad": "ESER",
       "handle": "Eser",
       "url": "https://open.spotify.com/show/5caTudamn1fCZ377elSXKU",
-      "serie": []
+      "serie": [
+        {
+          "f": "2026-11-27",
+          "seg": 27,
+          "pub": 2,
+          "alc": 25,
+          "vis": 32,
+          "int": 3,
+          "hrs": null
+        }
+      ]
     },
     {
       "cuenta": "Izlet Viajes",
@@ -420,8 +430,10 @@
       "ig": "",
       "sp": "https://open.spotify.com/episode/6yQoms2fEnccjyxmOOAukt",
       "tt": "",
-      "m": {},
-      "med": "",
+      "m": {
+        "rsp": 32
+      },
+      "med": "2026-11-27",
       "nota": "Ep. 01 en Spotify"
     },
     {
