@@ -377,7 +377,7 @@ section{margin-block:10px 34px}
   padding:7px 10px;font-family:var(--f-mono);font-size:.7rem;color:var(--fg);opacity:0;transition:opacity .12s;white-space:nowrap}
 .rtip b{color:var(--cyan2)}
 /* pipeline de episodios */
-.pipe{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin:4px 0 16px}
+.pipe{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:4px 0 16px}
 .pipe .st{position:relative;background:var(--glass);border:1px solid var(--line);padding:12px 12px 10px;min-width:0;cursor:pointer;text-align:left;color:var(--fg)}
 .pipe .st:first-child{border-radius:14px 4px 4px 14px} .pipe .st:last-child{border-radius:4px 14px 14px 4px}
 .pipe .st .n{font-family:var(--f-display);font-weight:800;font-size:1.6rem;line-height:1}
@@ -1234,7 +1234,7 @@ var PLAT={Instagram:{ab:"IG",bg:"linear-gradient(135deg,#f0c46b,#ff9a42)",c:"#ff
   Spotify:{ab:"SP",bg:"linear-gradient(135deg,#bfe9c9,#6fd59a)",c:"#9ff0c0"},
   Facebook:{ab:"FB",bg:"linear-gradient(135deg,#bcc5ff,#8b9cff)",c:"#bcc5ff"},
   LinkedIn:{ab:"IN",bg:"linear-gradient(135deg,#9fe9ff,#5bd2f0)",c:"#9fe9ff"}};
-var ESTADOS=[["Por grabar","#D0567E"],["Material bruto","#9db2c6"],["En edicion","#8b9cff"],["Listo para publicar","#f0c46b"],["Publicado","#6fd59a"],["A confirmar","#657a8f"]];
+var ESTADOS=[["Material bruto","#9db2c6"],["En edicion","#8b9cff"],["Listo para publicar","#f0c46b"],["Publicado","#6fd59a"],["A confirmar","#657a8f"]];
 var rview="cuentas", pfilter=null;
 function nfmt(n){ if(n==null||isNaN(n)) return "—"; if(n>=1e6) return (n/1e6).toFixed(n>=1e7?0:1).replace(".",",")+" M";
   if(n>=1e4) return (n/1e3).toFixed(n>=1e5?0:1).replace(".",",")+" k"; return Math.round(n).toLocaleString("es-AR"); }
