@@ -1,5 +1,5 @@
 {
-  "fecha": "26 nov 2026",
+  "fecha": "27 nov 2026",
   "guests": [
     {
       "n": "Joaquin de Luz",
@@ -11,7 +11,8 @@
       "hito": "Sin evento proximo confirmado. Su hito (gala ConcertDanza con Vasko Vassilev) ya fue el 2 ago 2026 en Conde Duque, Madrid.",
       "ult": "Re-verificado 16-nov 2026: 41,4k IG (estable). Feed danza; highlights Kennedy Center/Flamenco/Arte/Family + nuevos (Kairo, Feeling it). Sin hito nuevo datado.",
       "opo": "Clip evergreen 'danza que conversa con la musica' mientras el estreno sigue fresco en prensa; reservar una ola mayor para su proxima produccion.",
-      "prio": "watch"
+      "prio": "watch",
+      "seg": 41300
     },
     {
       "n": "Tati Ballesteros",
@@ -23,19 +24,22 @@
       "hito": "Sin evento datado nuevo tras la firma del 'Dia de las Escritoras' (FNAC Callao, Madrid, 17-oct-2026, ya realizada). 'Honrar la vida' (libro/audiolibro) disponible.",
       "ult": "Re-verificado 26-nov 2026: 588k IG (estable). Sin hito-gancho datado nuevo; 'Honrar la Vida' disponible + VIRMOR; representada para conferencias por Grupo BCC. Ventana de firma ya cerrada.",
       "opo": "Ventana de firma cerrada -> evergreen: cortar un reel del episodio con el eje VIRMOR / salir del piloto automatico y etiquetar @tati_ballesteros con link a 'Honrar la vida'. Reach 588k; reservar una ola mayor para su proximo evento datado.",
-      "prio": "watch"
+      "prio": "watch",
+      "seg": 589000,
+      "donde": "Sesiones previas (drive ESER)"
     },
     {
       "n": "Nicolas Coronado",
       "p": "España",
       "r": "Actor, modelo, artista plastico, facilitador de bienestar",
       "e": "grab",
-      "ep": "Del ruido mediatico a la paz del alma",
+      "ep": "01. El fracaso es el camino al éxito (publicado en Spotify el 25-nov-2026)",
       "tema": "Soltar expectativas y el exito superficial para animarse a ser 'el diferente'.",
       "hito": "Retiro de constelaciones familiares + activacion kundalini en @espaciotierrayoga (anunciado 15 sep; fecha del retiro a confirmar). Reaparecio en TV (#RuedaLaLetra, Telecinco).",
       "ult": "Re-verificado 16-nov 2026: 100k IG (estable). Bio autoconocimiento + @espaciotierrayoga; linktr.ee en bio. Sin fecha publica del retiro.",
       "opo": "Encaje alma/espiritualidad: ligar a 'Espacio Tierra'. Hay un retiro anunciado pero sin fecha publica clara -> confirmar fecha para mover a ola fuerte. Angulo extra: su regreso a TV.",
-      "prio": "watch"
+      "prio": "watch",
+      "seg": 100000
     },
     {
       "n": "Pola Jankowska",
@@ -47,7 +51,8 @@
       "hito": "Libro 'La estafa de la modernidad' (Deusto/Planeta, 13 may 2026). El pico mediatico de sept 2026 ya cedio; sin evento datado en octubre.",
       "ult": "Re-verificado 16-nov 2026: 799k IG (leve alza). Bio 'La Estafa de la Modernidad'; highlights activos (RETIRO, Women's Circle, Festivales, Workshops). Sin hito datado nuevo. · IG 26-nov: 823k (en alza sostenida).",
       "opo": "Reach 797k: amplificacion evergreen -> cortar un reel provocador (modernidad vs vida tradicional) y pedir repost a sus seguidores; reservar una ola mayor para su proxima gira/edicion o nuevo pico de prensa.",
-      "prio": "watch"
+      "prio": "watch",
+      "seg": 815000
     },
     {
       "n": "Kike Santander",
@@ -59,7 +64,8 @@
       "hito": "Ingreso al Salon de la Fama de los Compositores Latinos YA OCURRIO (14 oct 2026, Miami, Premios La Musa).",
       "ult": "Re-verificado 16-nov 2026: 346k IG (estable). 'Musica para sanar' @aloharmony.app + @kikesantanderacademy. Salon de la Fama ya enfriado. GRABADO -> publicar.",
       "opo": "Ventana del Salon de la Fama ya enfriada -> amplificacion evergreen: aun conviene PUBLICAR su episodio pronto (angulo 'musica para sanar'), etiquetar @ksantander. GRABADO -> publicar.",
-      "prio": "watch"
+      "prio": "watch",
+      "seg": 346000
     },
     {
       "n": "Mary Munive",
@@ -71,7 +77,9 @@
       "hito": "Ya asumio como Embajadora de CR en Italia (entrego credenciales al presidente italiano). Sin efemeride nueva datada.",
       "ult": "Re-verificado 26-nov 2026: 4,7k IG. Confirmada su instalacion como Embajadora de CR en Italia (credenciales entregadas; Diario Extra/Observador). Fuera del cargo de vicepresidenta. Angulo humano (medica, vocacion de servicio), sin ruido partidario.",
       "opo": "GRABADO -> PUBLICAR: angulo humano (medica, vocacion, servicio) sin carga partidaria; su instalacion como embajadora en Italia suma un gancho de actualidad. Buen momento para publicar su episodio.",
-      "prio": "watch"
+      "prio": "watch",
+      "seg": 4799,
+      "donde": "Sesiones previas (drive ESER)"
     },
     {
       "n": "Pilar Cisneros Gallo",
@@ -83,7 +91,9 @@
       "hito": "Fuera de la Asamblea (periodo terminado may 2026); actua como asesora del Gobierno sin cargo publico. Sin efemeride datada proxima.",
       "ult": "Re-verificado 16-nov 2026: 27,7k IG. Asesora del Gobierno (Laura Fernandez) sin cargo publico; actualmente en debate politico-legal activo (denuncia ante Procuraduria por su rol + causa penal de financiamiento de campana; cobertura CRHoy/Semanario). Por eso mantener SOLO el angulo humano, SIN ningun timing ni carga partidaria. · IG 26-nov: 28,9k.",
       "opo": "Fuera de la Asamblea: angulo humano (la peruana que hizo su vida en CR, vocacion periodistica) sin carga partidaria.",
-      "prio": "watch"
+      "prio": "watch",
+      "seg": 28800,
+      "donde": "Sesiones previas (drive ESER)"
     },
     {
       "n": "Dr. Luis Corrales",
@@ -95,7 +105,8 @@
       "hito": "Sin efemeride puntual. Actividad profesional continua (investigacion oncologica).",
       "ult": "Re-verificado 2-nov 2026: sigue sin IG personal (solo presencia institucional/academica: CIMCA, CLICaP, Clinica Biblica, Frontiers). Evergreen, sin efemeride puntual.",
       "opo": "Episodio evergreen sobre muerte, esperanza y resiliencia. Gancho posible: Dia Mundial contra el Cancer (4 feb) o meses de concientizacion.",
-      "prio": "watch"
+      "prio": "watch",
+      "donde": "Sesiones previas (drive ESER)"
     },
     {
       "n": "Norval Calvo",
@@ -107,7 +118,9 @@
       "hito": "Jurado del concurso 'La Dulce Vida' (Repretel, premios $30.000) EN EMISION/recta final. Director creativo de las transmisiones de fin de ano de Repretel (Q4). El cumpleanos (10-nov) ya paso.",
       "ult": "Re-verificado 16-nov 2026: @pelandoelojo 78,2k, show diario activo. Jurado de 'La Dulce Vida' (Repretel) + direccion creativa de fin de ano. GRABADO -> publicable.",
       "opo": "GRABADO -> PUBLICAR YA: buena ventana por su visibilidad en TV (jurado de 'La Dulce Vida' al aire + rol de fin de ano). Angulo 'el humor como medicina del alma'. Cross-promo con Viviana Calderon (ambos en 'La Dulce Vida', Repretel).",
-      "prio": "watch"
+      "prio": "watch",
+      "seg": 78200,
+      "donde": "Sesiones previas (drive ESER)"
     },
     {
       "n": "Ana Cristina Rivas y Otto Castro",
@@ -119,7 +132,9 @@
       "hito": "Sin efemeride puntual. Clinica 'Ortodontica' activa (Hospital La Catolica, San Jose).",
       "ult": "Re-verificado 16-nov 2026: @ortodonticacr ~2,1k (estable); clinica activa (reels educativos: bruxismo, apnea) en Hospital La Catolica. Sin novedad personal.",
       "opo": "Episodio de pareja + ciencia/alma + salud integral; evergreen, ideal para una ola de 'parejas' o 'profesionales con proposito'.",
-      "prio": "watch"
+      "prio": "watch",
+      "seg": 2068,
+      "donde": "Sesiones previas (drive ESER)"
     },
     {
       "n": "Mariana Asan",
@@ -131,7 +146,8 @@
       "hito": "Boda confirmada en su IG (despedida de soltera en junio). Sumada a 'la primera manana de FM Cordoba' (Cadena 3).",
       "ult": "Re-verificado 16-nov 2026: 89,4k IG (estable). Muy activa en radio (Cadena 3/Heat, FM Cordoba); highlights de boda y bebe. Si confirma novedad, tono amor/union; no empujar el episodio.",
       "opo": "Si confirma la boda por sus redes, felicitacion genuina (historia etiquetandola), NO empujar el episodio. Si se suma algo, tono amor/union de almas.",
-      "prio": "watch"
+      "prio": "watch",
+      "seg": 89500
     },
     {
       "n": "Ligia Madrigal",
@@ -143,7 +159,8 @@
       "hito": "Proyecto 7 Cumbres: proxima probable Aconcagua (temporada dic-feb 2026-27), aun sin fecha publica confirmada.",
       "ult": "Re-verificado 26-nov 2026: 70k IG. Sin novedad nueva: sigue en 4/7 cumbres (Kilimanjaro, oct) y no hay fecha publica del Aconcagua. Angulo duelo por su madre, con tacto.",
       "opo": "Evergreen: clip eje 'cual es tu Everest?' (alma/proposito + resiliencia tras el duelo, con tacto y confirmando el enfoque con ella). EN DOSSIER -> AGENDAR LA GRABACION YA; reservar la proxima ola fuerte para el Aconcagua (dic-feb).",
-      "prio": "watch"
+      "prio": "watch",
+      "seg": 70200
     },
     {
       "n": "Ginnes Rodriguez",
@@ -155,7 +172,8 @@
       "hito": "Las Historias'/'Informe 11' (Repretel/Canal 11) con ella de regreso tras su cirugia; podcast 'Realidades' (con Lussania Viquez) activo.",
       "ult": "Re-verificado 26-nov 2026: 283k IG. Sigue vigente el regreso emotivo a Repretel ('Las Historias') tras cirugia de columna; rehabilitacion en marcha (La Nacion/La Teja/Repretel). Tema SENSIBLE de salud. Mantener SOLO el angulo humano/espiritual (superacion, la persona detras de la figura), con tacto y confirmando el enfoque con ella.",
       "opo": "Doble impulso: regreso a TV (pico de visibilidad) + relato de superacion tras la cirugia. EN DOSSIER -> AGENDAR la grabacion YA. Por ser tema de salud, MAXIMO tacto y CONFIRMAR el enfoque con ella; foco en resiliencia/esperanza, sin morbo. Posible cross-promo podcast-a-podcast ('Realidades').",
-      "prio": "hot"
+      "prio": "hot",
+      "seg": 283000
     },
     {
       "n": "Viviana Calderon",
@@ -167,7 +185,8 @@
       "hito": "Conduce 'Conexion Futbol' (Repretel Canal 6), domingos 7:30pm (3a temporada, regreso 26 abr 2026).",
       "ult": "Re-verificado 16-nov 2026: 464k IG (estable). Doble pantalla (Conexion Futbol + 'La Dulce Vida', Repretel); cross-promo con Norval Calvo. Sin nuevo hito datado.",
       "opo": "Vigente en pantalla; amplificar ligando al tema de las criticas/cuerpo y el deporte como bienestar. Cross-promo posible con Norval Calvo (ambos en 'La Dulce Vida', Repretel).",
-      "prio": "watch"
+      "prio": "watch",
+      "seg": 464000
     },
     {
       "n": "Anthony Venegas Abarca",
@@ -179,7 +198,8 @@
       "hito": "Campana al Oscar: shortlist de la Academia a mediados de dic-2026 (ya a ~2-3 semanas); nominaciones ene-2027.",
       "ult": "Re-verificado 26-nov 2026: 2,5k IG. Campana al Oscar ACTIVA y ventana estrechandose: 'El Monaguillo, el Cura y el Jardinero' es el representante oficial de CR (documental); shortlist mediados de dic-2026, nominaciones ene-2027 (Hollywood Reporter/Observador/Nacion). Angulo digno, con tacto.",
       "opo": "Momento fuerte y digno con ventana corriendo (shortlist a ~2-3 semanas): amplificar con MAXIMO RESPETO el impacto social (sanacion, voz de sobrevivientes, 'Ley de Derecho al Tiempo'), NO el detalle del abuso, confirmando el enfoque con el. EN DOSSIER -> AGENDAR la grabacion YA (la ventana Oscar corre hasta dic-ene).",
-      "prio": "watch"
+      "prio": "watch",
+      "seg": 2500
     },
     {
       "n": "Lucia Esquivel",
@@ -203,7 +223,8 @@
       "hito": "Nota en La Nacion (6 abr 2026) con ella y su esposo Bryan Ruiz (tema sensible: validar enfoque y consentimiento).",
       "ult": "Re-verificado 16-nov 2026: 72,2k IG. Tema SENSIBLE: fe/familia/resiliencia; bio con enlace gofund.me (campana). NO amplificar sin su consentimiento explicito; foco sanacion/esperanza, sin morbo.",
       "opo": "Momento sensible on-theme (fe/sanacion/resiliencia): si ella quiere, angulo alma/resiliencia familiar; si no, por el emprendimiento. Confirmar SIEMPRE el enfoque con ella antes de mover.",
-      "prio": "watch"
+      "prio": "watch",
+      "seg": 72200
     },
     {
       "n": "Susana Weisleder",
@@ -215,7 +236,8 @@
       "hito": "Proyecto de concientizacion 'The Invisible Emergency' (salud mental) en marcha; Telly Award confirmado en su IG.",
       "ult": "Re-verificado 16-nov 2026: 1,4k IG (estable). Arquitectura + Telly Award; highlights Synagogues/My beliefs/JCC. Evergreen; sin nuevo hito.",
       "opo": "Evergreen con respaldo nuevo (Telly Award) y un proyecto social vigente; cruce ideal con su eje 'diseno de espacios sagrados + misticismo/Cabala'.",
-      "prio": "watch"
+      "prio": "watch",
+      "seg": 1420
     },
     {
       "n": "Dra. Gabriela Morales",
@@ -227,7 +249,8 @@
       "hito": "Vinculo directo con Rene: talleres y vivos de 'Energia Femenina y Masculina' y 'Creencias Limitantes' junto a @reneboiero.",
       "ult": "Re-verificado 16-nov 2026: @gabyconciencia 2,4k (estable). Ginecologa/sexologa/consteladora; colaboracion directa con @reneboiero. Sin nuevo hito datado.",
       "opo": "Cruce potente medicina+constelaciones+sexologia; ademas ya tiene cross-link con otra invitada de ESER (Ines Sheero / 'Te Tengo Un Cuento'). Material disponible.",
-      "prio": "watch"
+      "prio": "watch",
+      "seg": 2380
     },
     {
       "n": "Valeria Odetti",
@@ -239,7 +262,8 @@
       "hito": "Inscripcion abierta a la Certificacion de Posgrado en Diseno Instruccional; 'IX Jornadas de Educacion' (era de la IA).",
       "ult": "Re-verificado 16-nov 2026: 958 IG (estable). Educacion + IA (FLACSO): IX Jornadas (era de la IA) + Certificacion de Posgrado en Diseno Instruccional (inscripcion abierta). · IG 26-nov: 956 (estable); web valeriaodetti.com CAIDA (dominio Wix sin conectar) -> amplificar via IG.",
       "opo": "Angulo 'educacion, tecnologia y sentido del aprendizaje'; buen contrapunto reflexivo. Evergreen, ahora con hito academico (jornadas/certificacion).",
-      "prio": "watch"
+      "prio": "watch",
+      "seg": 956
     },
     {
       "n": "Marta",
@@ -263,7 +287,8 @@
       "hito": "No encontrado (IG-only).",
       "ult": "Re-verificado 16-nov 2026: 759 IG (estable); @casaalma_cordoba la sigue. Vinculo directo con Rene (convive espiritual en @casaalma_cordoba). Perfil Gestalt (Cordoba).",
       "opo": "Tema nucleo alma (Gestalt, vinculos, soledad). NUEVO vinculo directo con Rene: co-dirigio un convive espiritual en @casaalma_cordoba. Perfil listo para dossier; cuenta chica -> apoyarse en el cruce con Rene y en el circulo ESER.",
-      "prio": "quiet"
+      "prio": "quiet",
+      "seg": 760
     },
     {
       "n": "Analia Bonifay",
@@ -275,7 +300,8 @@
       "hito": "Presento 'El Jardin Robado' (conversatorio sobre narrativa familiar); club de lectura @circulodetintas (encuentro 30-sep, Villa Allende).",
       "ult": "Re-verificado 16-nov 2026: 1,5k IG (estable). Actividad literaria constante ('El Jardin Robado', club de lectura @circulodetintas).",
       "opo": "Tiene libro/actividad confirmada (Feria del Libro, club de lectura): gancho claro (literatura + interioridad).",
-      "prio": "watch"
+      "prio": "watch",
+      "seg": 1482
     },
     {
       "n": "Dr. Diego Andres Ghersevich",
@@ -287,7 +313,8 @@
       "hito": "No encontrado.",
       "ult": "Re-verificado 16-nov 2026: IG personal sigue PRIVADO (0 pub, 15 seg). Perfil profesional confirmado (psiquiatra, psicotrauma; AcademiaAIPI). Material profesional publico disponible.",
       "opo": "Eje salud mental / psicotrauma (muy actual). Sin IG publico para amplificar, pero perfil profesional solido -> dossier viable. Para amplificar: pedir material/handle o usar sus formaciones (psicotrauma) como gancho.",
-      "prio": "watch"
+      "prio": "watch",
+      "seg": 15
     },
     {
       "n": "Ines Sheero",
@@ -299,7 +326,8 @@
       "hito": "Sin hito datado proximo; podcast 'Te Tengo Un Cuento' activo (evergreen). La ventana del lanzamiento SHE Capsule/web (4-oct) ya cerro.",
       "ult": "Re-verificado 16-nov 2026: 415k IG (estable). Host 'Te Tengo Un Cuento' + fundadora SHE; highlight 'MI PODCAST'. Evergreen cross-promo.",
       "opo": "Ventana de lanzamiento cerrada -> pasar a evergreen: cross-promo podcast-a-podcast ('Te Tengo Un Cuento'), reel citando su episodio, etiquetar @inessheero.",
-      "prio": "watch"
+      "prio": "watch",
+      "seg": 416000
     },
     {
       "n": "Dr. Claudio Dubersarsky",
@@ -311,7 +339,56 @@
       "hito": "Mes del cancer de mama (octubre) ya cerro (31-oct). Proximo gancho natural: Dia Mundial contra el Cancer (4-feb-2027). Fundacion 'Acompanar tambien es sanar' y streaming 'Resilientes' activos.",
       "ult": "Re-verificado 16-nov 2026: ~15,9k IG. Oncologo, autor de 4 libros, fundador de Campanita; highlight 'Resilientes'. Proximo gancho 4-feb (Dia Mundial contra el Cancer). GRABADO.",
       "opo": "Eje 'medicina con alma / humanizacion del diagnostico'. Ventana de octubre ya cerrada -> amplificacion evergreen: PUBLICAR el episodio con relato humano ('Resilientes'); reservar una ola mayor para el 4-feb (Dia Mundial contra el Cancer). GRABADO -> publicar.",
-      "prio": "watch"
+      "prio": "watch",
+      "seg": 16000
+    },
+    {
+      "n": "Marisa Hirtz",
+      "p": "Argentina",
+      "r": "",
+      "e": "dossier",
+      "ep": "",
+      "tema": "",
+      "hito": "",
+      "ult": "26-nov 2026: no identificable en la web solo con nombre + pais (resultados sin coincidencia clara). Pendiente de datos del equipo: apellido/institucion, rubro, tema de la entrevista y handle de IG.",
+      "opo": "",
+      "prio": "quiet"
+    },
+    {
+      "n": "Marta Giacone",
+      "p": "Argentina",
+      "r": "",
+      "e": "dossier",
+      "ep": "",
+      "tema": "",
+      "hito": "",
+      "ult": "26-nov 2026: no identificable en la web solo con nombre + pais (resultados sin coincidencia clara). Pendiente de datos del equipo: apellido/institucion, rubro, tema de la entrevista y handle de IG.",
+      "opo": "",
+      "prio": "quiet"
+    },
+    {
+      "n": "Liliana Godoy",
+      "p": "Argentina",
+      "r": "",
+      "e": "dossier",
+      "ep": "",
+      "tema": "",
+      "hito": "",
+      "ult": "26-nov 2026: no identificable en la web solo con nombre + pais (resultados sin coincidencia clara). Pendiente de datos del equipo: apellido/institucion, rubro, tema de la entrevista y handle de IG.",
+      "opo": "",
+      "prio": "quiet"
+    },
+    {
+      "n": "Adrian Anuch",
+      "p": "Argentina",
+      "r": "",
+      "e": "dossier",
+      "ep": "",
+      "tema": "",
+      "hito": "",
+      "ult": "26-nov 2026: no identificable en la web solo con nombre + pais (resultados sin coincidencia clara). Pendiente de datos del equipo: apellido/institucion, rubro, tema de la entrevista y handle de IG.",
+      "opo": "",
+      "prio": "quiet"
     },
     {
       "n": "Edgar Piedra",
@@ -323,7 +400,8 @@
       "hito": "No encontrado.",
       "ult": "Re-verificado 16-nov 2026: @edgard.stone (Edgar Piedra, 312 seg) confirmado; seguido por casaalma_cordoba y fundacion_almas_argentina (circulo ESER). Especialidad NO confirmada. Cuenta chica.",
       "opo": "Confirmar con el equipo especialidad y tema de la entrevista. Cuenta chica / poco material publico para amplificar hoy.",
-      "prio": "quiet"
+      "prio": "quiet",
+      "seg": 314
     },
     {
       "n": "Magali Gaido",
@@ -335,7 +413,8 @@
       "hito": "Animadora del Festival Nacional de Doma y Folklore de Jesus Maria (ed. 61, enero 2027) — primera dupla femenina de animadoras (con Natalia Balverdi). Grilla +60 artistas y entradas a la venta.",
       "ult": "Re-verificado 26-nov 2026: ~130k IG. Confirmado (La Voz/Perfil/Infonegocios): ed. 61 del Festival de Jesus Maria (enero 2027) con grilla +60 nombres y venta de entradas abierta; ella es, con Natalia Balverdi, la primera dupla femenina de animadoras del festival. Jefa de redes en La Voz.",
       "opo": "Gancho de temporada EN ASCENSO (festival en ~6-7 semanas; promo y venta de entradas activas): amplificacion evergreen ahora apoyandose en 'primera dupla femenina de animadoras'; reforzar fuerte hacia enero cuando suba la cobertura. Angulo historias dentro y fuera de la cancha.",
-      "prio": "watch"
+      "prio": "watch",
+      "seg": 130000
     },
     {
       "n": "Ana Antic",
@@ -347,31 +426,37 @@
       "hito": "Reconocida entre las '50 mujeres influyentes' (L'Oreal Paris + HOLA); comite MBFW Madrid; pasarela S/S27 ya paso (14-19 sep).",
       "ult": "Re-verificado 16-nov 2026: 201k IG (estable). Bio confirma comite @mbfwmadrid + '50 mujeres influyentes'; circuito moda/branding activo.",
       "opo": "Validacion institucional (comite MBFW Madrid) + reconocimiento '50 mujeres influyentes' + alcance 203k: publicar su episodio ligandolo a esos respaldos. Amplificacion evergreen.",
-      "prio": "watch"
+      "prio": "watch",
+      "seg": 201000,
+      "donde": "Sesiones previas (drive ESER)"
     },
     {
       "n": "Daniel Elbittar",
       "p": "Mexico",
       "r": "Actor y cantante (telenovelas Venezuela/Mexico); nacido en Caracas",
-      "e": "dossier",
+      "e": "grab",
       "ep": "",
       "tema": "El hombre detras del villano: desarraigo, mascara y reconstruccion del alma lejos de casa.",
       "hito": "Grabaciones de 'Un Angel, Inocencia' (Televisa, remake de 'La criada bien criada', junto a Biby Gaytan) en marcha (nov-2026); estreno previsto 2027.",
       "ult": "Re-verificado 26-nov 2026: 2,3 M IG. Confirmado: en rodaje de 'Un Angel, Inocencia' (Televisa, con Biby Gaytan que vuelve a la TV tras 18 anos); estreno 2027 (LasEstrellas/TVyNovelas/Caras). Exclusivo de Televisa; esposa Sabrina Seara. Esta en Mexico, en rodaje.",
-      "opo": "ALCANCE 2,3 M + proyecto Televisa vigente ('Inocencia', en grabacion). A GRABAR -> AGENDAR/CONFIRMAR la grabacion de ESER YA para capitalizar su reach y el momento (esta en Mexico, en rodaje). Angulo alma 'el hombre detras del villano' / desarraigo y reconstruccion.",
-      "prio": "hot"
+      "opo": "GRABADO en Mexico (Cap 3) -> editar y PUBLICAR mientras sigue el rodaje de 'Un Angel, Inocencia' (Televisa). Alcance 2,3 M: pedir Collab y repost. Angulo 'el hombre detras del villano' / desarraigo.",
+      "prio": "hot",
+      "seg": 2300000,
+      "donde": "Mexico (Cap 3)"
     },
     {
       "n": "Alicia Jaziz",
       "p": "Mexico",
       "r": "Actriz (telenovelas y series: Imperio de mentiras, Ingobernable, Como agua para chocolate); en escena desde los 10 anos",
-      "e": "dossier",
+      "e": "grab",
       "ep": "",
       "tema": "Crecer frente a la camara y encontrar la identidad propia detras de los personajes.",
       "hito": "Temporada final de 'Como agua para chocolate' (HBO Max) ya se estreno (feb 2026). Sin nuevo hito datado; a grabar en Mexico estos dias para ESER.",
       "ult": "Re-verificado 16-nov 2026: 229k IG (estable). Nuevo highlight 'LADRONES' (posible proyecto nuevo, sin fecha publica confirmada); 'Como agua para chocolate' (HBO Max) como referencia evergreen. A grabar en Mexico.",
-      "opo": "A GRABAR -> agendar y confirmar la grabacion pronto (esta en Mexico estos dias). Su serie 'Como agua para chocolate' sirve como referencia evergreen (temporada final ya emitida). Angulo alma: crecer frente a camara / identidad propia.",
-      "prio": "watch"
+      "opo": "GRABADO en Mexico (Cap 4) -> editar y publicar; angulo 'crecer frente a camara / identidad propia'. Etiquetar @aliciajaziz y pedir Collab.",
+      "prio": "watch",
+      "seg": 228000,
+      "donde": "Mexico (Cap 4)"
     },
     {
       "n": "Gaby Vargas",
@@ -383,7 +468,8 @@
       "hito": "Tu Viaje del Heroe' (conferencia con causa) + presencia en ferias del libro (FIL). Sin fecha unica datada confirmada.",
       "ult": "Re-verificado 26-nov 2026: 463k IG (estable). Escritora/conferencista activa (HeartMath, Eneagrama, 'Viaje del Heroe'); eventos de conferencia vigentes. A grabar en Mexico.",
       "opo": "Gran alcance (464k) + fuerte afinidad ESER (bienestar/alma). A grabar en Mexico: agendar; al publicar etiquetar @gaby_vargas_g. Temas sensibles solo con su consentimiento.",
-      "prio": "watch"
+      "prio": "watch",
+      "seg": 464000
     },
     {
       "n": "Saskia de Winter",
@@ -395,67 +481,89 @@
       "hito": "",
       "ult": "Re-verificado 16-nov 2026: @saskiadewinter 49,5k IG (en alza). Psicologia de ventas/negociacion; Samurai Game(R); enlace en bio 'Un Solo Equipo' (swtacademy.com). A grabar en Mexico.",
       "opo": "Afinidad ESER (autoconocimiento/consciencia en los negocios). A grabar en Mexico: agendar. Tratar el tema 'trauma' con tacto.",
-      "prio": "watch"
+      "prio": "watch",
+      "seg": 49700
     },
     {
       "n": "Quetty Pasquel",
       "p": "Mexico",
       "r": "Astrologa; cursos y lectura de carta astral",
-      "e": "dossier",
+      "e": "grab",
       "ep": "",
       "tema": "La astrologia como lenguaje del autoconocimiento y los ciclos de la vida.",
       "hito": "",
       "ult": "Re-verificado 16-nov 2026: @quetty_pasa_astrologa ~1,9k IG + YouTube (cuenta chica; la sigue el circulo ESER). A grabar; pedir mini-bio al equipo.",
-      "opo": "Afinidad ESER (espiritualidad/autoconocimiento). Pedir mini-bio y trayectoria al equipo antes de grabar; cuenta chica para amplificar.",
-      "prio": "watch"
+      "opo": "GRABADO en Mexico (Cap 6) -> editar; angulo astrologia y ciclos de la vida. Cuenta chica: apoyarse en el circulo ESER.",
+      "prio": "watch",
+      "seg": 1850,
+      "donde": "Mexico (Cap 6)"
     },
     {
       "n": "Victor Calderon",
       "p": "Mexico",
       "r": "Empresario; fundador y CEO de ArCcanto (finanzas corporativas, valoracion de empresas, emprendimiento)",
-      "e": "dossier",
+      "e": "grab",
       "ep": "",
       "tema": "Exito, dinero, conciencia y proposito: el ser humano detras del empresario.",
       "hito": "Sin efemeride publica datada. Dossier ESER listo en Drive -> agendar grabacion.",
       "ult": "Re-verificado 16-nov 2026: @victorcalderoncuevas ~1,3k IG. CFO compartido/valuacion de empresas y M&A (ArCcanto, CDMX); arccanto.com en bio. EN DOSSIER -> agendar.",
-      "opo": "EN DOSSIER -> agendar grabacion (dossier de temas ya creado). Perfil de finanzas con poca presencia mediatica: al publicar, apoyarse en el eje 'exito, dinero y conciencia / el ser humano detras del empresario'.",
-      "prio": "watch"
+      "opo": "GRABADO en Mexico (Cap 1) -> editar; eje 'exito, dinero y conciencia / el ser humano detras del empresario'.",
+      "prio": "watch",
+      "seg": 1254,
+      "donde": "Mexico (Cap 1)"
     },
     {
       "n": "Gladys Sastre",
       "p": "Mexico",
       "r": "Medica (cirujana); medicina funcional integrativa y terapia hormonal",
-      "e": "dossier",
+      "e": "grab",
       "ep": "",
       "tema": "Salud hormonal y bienestar integral; cuerpo, hormonas y conciencia.",
       "hito": "Sin efemeride publica datada. Falta armar dossier ESER.",
       "ult": "Re-verificado 16-nov 2026: @glad.sastre 164k IG (estable). Medicina integrativa/longevidad/menopausia; highlights SUPLEMENTOS/ADAPTOGENOS/TIROIDES/CONGRESO. Web gladsastre.com (masterclasses). Contenido de bienestar activo.",
-      "opo": "Afinidad ESER (bienestar/cuerpo-alma). Armar dossier y pedir al equipo tema/estado; cuenta on-theme para amplificar via salud hormonal/bienestar.",
-      "prio": "watch"
+      "opo": "GRABADO en Mexico (Cap 2) -> editar y publicar; angulo salud hormonal y bienestar cuerpo-alma. Alcance 164k: pedir Collab con @glad.sastre.",
+      "prio": "watch",
+      "seg": 164000,
+      "donde": "Mexico (Cap 2)"
     },
     {
       "n": "Maribel Barberena",
       "p": "por confirmar",
       "r": "Terapeuta y facilitadora de bienestar/conciencia; fundadora de 'Sanarte, Cuerpo, Mente y Alma' y del proyecto 'Mujer Medicina'",
-      "e": "dossier",
+      "e": "grab",
       "ep": "",
       "tema": "Conciencia, cuerpo y alma: el poder de recordar quienes somos.",
       "hito": "Sin efemeride publica datada. Dossier ESER de temas ya creado en Drive -> agendar grabacion.",
       "ult": "2-nov 2026: identificada via dossier ESER (Drive). Facilitadora de bienestar (+20 anos); fundo 'Sanarte, Cuerpo, Mente y Alma'; proyecto 'Mujer Medicina'. Sin IG/handle confirmado -> pedir al equipo.",
-      "opo": "Afinidad ESER total (conciencia/alma). EN DOSSIER (temas listos) -> AGENDAR la grabacion. Para amplificar, pedir al equipo su IG/handle y alcance.",
-      "prio": "watch"
+      "opo": "GRABADO en Mexico (Cap 7) -> editar. Pedir al equipo su IG/handle para amplificar.",
+      "prio": "watch",
+      "donde": "Mexico (Cap 7)"
     },
     {
       "n": "Araceli Ortega",
       "p": "Mexico",
       "r": "Economista, investigadora y especialista en politicas publicas (pobreza, desigualdad, genero, IA)",
-      "e": "dossier",
+      "e": "grab",
       "ep": "",
       "tema": "La economia detras de los numeros y el alma detras de las decisiones.",
       "hito": "Sin efemeride publica datada. Dossier ESER de temas ya creado en Drive -> agendar grabacion. Publicaciones 2026: cuidado como derecho humano; IA y desigualdad en Mexico.",
       "ult": "2-nov 2026: identificada via dossier ESER (Drive) = Araceli Ortega Diaz, economista mexicana. Investiga pobreza, desigualdad, genero e IA. Sin IG/handle confirmado -> pedir al equipo.",
-      "opo": "Afinidad ESER (dignidad humana, sentido, conciencia social). EN DOSSIER (temas listos) -> AGENDAR la grabacion. Angulo alma: 'quien sos cuando dejas tus titulos'. Pedir al equipo su IG/alcance para amplificar.",
-      "prio": "watch"
+      "opo": "GRABADO en Mexico (Cap 8) -> editar. Angulo 'quien sos cuando dejas tus titulos'. Pedir al equipo su IG.",
+      "prio": "watch",
+      "donde": "Mexico (Cap 8)"
+    },
+    {
+      "n": "Jesus Elbittar (a confirmar)",
+      "p": "Venezuela / Mexico",
+      "r": "Empresario y restaurantero; terapeuta (constelaciones familiares, medicina cuantica); socio del proyecto FPAN",
+      "e": "grab",
+      "ep": "",
+      "tema": "Golpes de la vida que despiertan la conciencia; merecimiento y animarse a ser el terapeuta que uno es.",
+      "hito": "Sin efemeride publica datada.",
+      "ult": "27-nov 2026: episodio GRABADO en Mexico (Cap 5). En el video Rene lo presenta como 'Jesus' (Jesus Maria), venezolano, socio de su hermano Daniel en el proyecto FPAN. La carpeta dice 'JESUS_VITAR': apellido e IG A CONFIRMAR con el equipo.",
+      "opo": "GRABADO -> confirmar apellido e IG con el equipo. Frase fuerte de Rene en el episodio: 'O vos sos consciente o la vida te hace consciente'. Si es hermano de Daniel Elbittar, cross-promo entre ambos episodios.",
+      "prio": "watch",
+      "donde": "Mexico (Cap 5)"
     }
   ]
 }
