@@ -400,6 +400,40 @@ section{margin-block:10px 34px}
 .rnote{color:var(--faint);font-size:.78rem;margin-top:10px}
 @media (max-width:900px){ .acc-grid{grid-template-columns:repeat(2,1fr)} .rkpis{grid-template-columns:repeat(2,1fr)} .pipe{grid-template-columns:repeat(3,1fr)} .pipe .st{border-radius:10px!important} }
 @media (max-width:560px){ .acc-grid{grid-template-columns:1fr} .pipe{grid-template-columns:repeat(2,1fr)} .acc .unit{display:none} }
+
+/* tarjetas por unidad de negocio */
+.unit-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.ucard{position:relative;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.08);
+  background:var(--glass);backdrop-filter:blur(8px);min-width:0;display:flex;flex-direction:column}
+.ucard .band{position:relative;display:flex;align-items:center;gap:16px;padding:14px 18px 30px;min-height:104px;overflow:hidden}
+.ucard .band::after{content:"";position:absolute;right:-40px;top:-60px;width:200px;height:200px;border-radius:50%;
+  background:radial-gradient(circle,var(--u-acc),transparent 65%);opacity:.28}
+.ucard .logo{position:relative;z-index:1;height:58px;max-width:46%;display:flex;align-items:center}
+.ucard .logo img{max-height:58px;max-width:100%;object-fit:contain;filter:drop-shadow(0 2px 10px rgba(0,0,0,.35))}
+.ucard .mono{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font-family:var(--f-display);
+  font-weight:800;font-size:1.4rem;color:var(--u-acc);border:1.5px solid var(--u-acc)}
+.ucard .utot{position:relative;z-index:1;margin-left:auto;text-align:right}
+.ucard .utot .n{font-family:var(--f-display);font-weight:800;font-size:1.9rem;line-height:1;color:#fff;font-variant-numeric:tabular-nums}
+.ucard .utot .l{font-family:var(--f-mono);font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.72);margin-top:6px}
+.ucard .uname{position:absolute;left:18px;bottom:9px;z-index:1;font-family:var(--f-mono);font-size:.56rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.nets{display:flex;flex-direction:column;padding:6px 12px 12px}
+.net{display:grid;grid-template-columns:30px minmax(0,1fr) auto;grid-template-rows:auto auto;column-gap:10px;row-gap:2px;
+  align-items:center;padding:10px 6px;border-bottom:1px solid var(--line)}
+.net:last-child{border-bottom:0}
+.net .ico{grid-row:1/3;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:rgba(255,255,255,.06);
+  border:1px solid var(--line2);color:var(--u-acc)}
+.net .ico svg{width:17px;height:17px}
+.net .h{min-width:0;font-size:.86rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.net .h b{font-weight:600} .net .h a,.net .h span{font-family:var(--f-mono);font-size:.68rem;color:var(--muted);margin-left:6px}
+.net .v{text-align:right;font-family:var(--f-display);font-weight:800;font-size:1.15rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.net .v small{font-family:var(--f-mono);font-weight:400;font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin-left:5px}
+.net .sub{grid-column:2/4;display:flex;align-items:center;gap:10px;min-width:0}
+.net .sub .spark{height:28px;flex:1;min-width:60px}
+.net .sub .m{font-family:var(--f-mono);font-size:.62rem;color:var(--faint);white-space:nowrap}
+.net.pend .v{color:var(--faint);font-size:.8rem;font-family:var(--f-mono);font-weight:400}
+.ufoot{margin-top:auto;padding:9px 18px;border-top:1px solid var(--line);font-family:var(--f-mono);font-size:.62rem;color:var(--faint);
+  display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+@media (max-width:900px){ .unit-grid{grid-template-columns:1fr} }
 </style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -458,9 +492,9 @@ section{margin-block:10px 34px}
         <div class="kpi cyan"><div class="n" id="rk-aud">—</div><div class="l">Audiencia total</div></div>
         <div class="kpi"><div class="n" id="rk-cre">—</div><div class="l">Crecimiento (cuentas con historial)</div></div>
         <div class="kpi gold"><div class="n" id="rk-yt">—</div><div class="l">Suscriptores YouTube</div></div>
-        <div class="kpi"><div class="n" id="rk-acc">—</div><div class="l">Cuentas medidas</div></div>
+        <div class="kpi"><div class="n" id="rk-acc">—</div><div class="l">Redes medidas</div></div>
       </div>
-      <div class="acc-grid" id="acc-grid"></div>
+      <div class="unit-grid" id="acc-grid"></div>
     </div>
     <div id="r-episodios" hidden>
       <div class="pipe" id="pipe"></div>
@@ -1193,30 +1227,58 @@ function sparkSVG(s,color){
   return '<svg class="spark" viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" role="img" aria-label="Evolución de seguidores">'
     +'<path class="ar" d="'+area+'" fill="'+color+'"/><path class="ln" d="'+d+'" stroke="'+color+'"/>'+dots+'</svg>';
 }
-function accHTML(a){
-  var pl=PLAT[a.plataforma]||{ab:"✦",bg:"var(--glass2)",c:"#9fe9ff"}, s=serie(a), last=s[s.length-1];
-  var lbl=a.plataforma==="YouTube"?"suscriptores":(a.plataforma==="Spotify"?"seguidores del show":"seguidores");
-  var handle=a.url?'<a href="'+esc(a.url)+'" target="_blank" rel="noopener">'+esc(a.handle||a.url)+'</a>':'<span>'+esc(a.handle||"handle a confirmar")+'</span>';
-  var body = last
-    ? '<div class="big"><span class="n">'+nfmt(+last.seg)+'</span><span class="l">'+lbl+'</span>'+deltaHTML(s)+'</div>'
-      +sparkSVG(s,pl.c)
-      +'<div class="meta2">'+(last.pub!=null&&last.pub!==""?esc(String(last.pub))+' publicaciones · ':'')+'medido '+esc(fdate(last.f))+'</div>'
-    : '<div class="pend">Sin medición todavía — completar en la planilla.</div>';
-  return '<article class="acc"><div class="top"><span class="pf" style="background:'+pl.bg+'">'+pl.ab+'</span>'
-    +'<div class="who"><b>'+esc(a.cuenta)+'</b>'+handle+'</div><span class="unit">'+esc(a.unidad||"")+'</span></div>'+body+'</article>';
+var UNITS=[
+  {k:"rene",nombre:"René Boiero",match:["rene","rene boiero"],logo:"./logos/rene.png",c1:"#4B3F72",c2:"#2A2144",acc:"#E0C878",tag:"Marca madre"},
+  {k:"eser",nombre:"ESER",match:["eser","eser podcast"],logo:"./eser.png",c1:"#2E5464",c2:"#0C1E2A",acc:"#8CD7F0",tag:"Podcast"},
+  {k:"casa",nombre:"Casa Alma",match:["casa alma"],logo:"./logos/casaalma.png",c1:"#0C7A7D",c2:"#083F40",acc:"#E7C98E",tag:"Experiencias · Cabalango"},
+  {k:"fund",nombre:"Fundación Almas",match:["fundacion almas","fundacion"],logo:"./logos/fundacion.png",c1:"#7A2440",c2:"#4A1426",acc:"#D9DCE1",tag:"Impacto social"},
+  {k:"izlet",nombre:"Izlet Viajes",match:["izlet","izlet viajes"],logo:"",mono:"IZ",c1:"#24476B",c2:"#13263A",acc:"#9FC8EE",tag:"Viajes"},
+  {k:"dulce",nombre:"Dulce Antojos",match:["dulce antojos"],logo:"",mono:"DA",c1:"#7A4A5C",c2:"#3E2530",acc:"#F2C1CF",tag:"Gastronomía"}];
+var ICON={
+  Instagram:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>',
+  YouTube:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor" stroke="none"/></svg>',
+  TikTok:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.6 2.2 4.4 5 4.6"/></svg>',
+  Spotify:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 9.5c3-1 6.5-.7 9 .8M8 12.7c2.5-.7 5.2-.4 7.3.8M8.6 15.6c1.9-.5 3.8-.3 5.4.6"/></svg>',
+  Facebook:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14.5 21v-8h3l.5-3.5h-3.5V7.8c0-1 .4-1.8 1.9-1.8H18V3.2c-.6-.1-1.6-.2-2.7-.2-2.6 0-4.3 1.6-4.3 4.4v2.1H8V13h3v8"/></svg>',
+  LinkedIn:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>'};
+var PORDEN=["Instagram","YouTube","TikTok","Spotify","Facebook","LinkedIn"];
+function unitOf(a){ var u=norm(a.unidad||a.cuenta);
+  for(var i=0;i<UNITS.length;i++){ if(UNITS[i].match.indexOf(u)>=0) return UNITS[i]; } return null; }
+function netHTML(a,U){
+  var s=serie(a), last=s[s.length-1], ic=ICON[a.plataforma]||'✦';
+  var lbl=a.plataforma==="YouTube"?"subs":"seg.";
+  var handle=a.url?'<a href="'+esc(a.url)+'" target="_blank" rel="noopener">'+esc(a.handle||"")+'</a>':'<span>'+esc(a.handle||"handle a confirmar")+'</span>';
+  if(!last) return '<div class="net pend"><span class="ico">'+ic+'</span><div class="h"><b>'+esc(a.plataforma)+'</b>'+handle+'</div><div class="v">completar</div></div>';
+  return '<div class="net"><span class="ico">'+ic+'</span><div class="h"><b>'+esc(a.plataforma)+'</b>'+handle+'</div>'
+    +'<div class="v">'+nfmt(+last.seg)+'<small>'+lbl+'</small></div>'
+    +'<div class="sub">'+deltaHTML(s)+(s.length>1?sparkSVG(s,U.acc):'')
+    +'<span class="m">'+(last.pub!=null&&last.pub!==""?esc(String(last.pub))+' publ.':'')+'</span></div></div>';
+}
+function unitHTML(U,accs){
+  accs.sort(function(a,b){return PORDEN.indexOf(a.plataforma)-PORDEN.indexOf(b.plataforma);});
+  var tot=0,n=0,fe="";
+  accs.forEach(function(a){var s=serie(a); if(s.length){tot+=+s[s.length-1].seg; n++; if(s[s.length-1].f>fe) fe=s[s.length-1].f;}});
+  var logo=U.logo?'<div class="logo"><img src="'+U.logo+'" alt="'+esc(U.nombre)+'"></div>':'<div class="logo"><span class="mono">'+esc(U.mono||"✦")+'</span></div>';
+  return '<article class="ucard" style="--u-acc:'+U.acc+'">'
+    +'<div class="band" style="background:linear-gradient(120deg,'+U.c1+','+U.c2+')">'+logo
+    +'<div class="utot"><div class="n">'+(n?nfmt(tot):"—")+'</div><div class="l">audiencia · '+accs.length+' redes</div></div>'
+    +'<span class="uname">'+esc(U.nombre)+' · '+esc(U.tag)+'</span></div>'
+    +'<div class="nets">'+(accs.length?accs.map(function(a){return netHTML(a,U);}).join(""):'<div class="net pend"><span class="ico">✦</span><div class="h"><b>Sin redes cargadas</b></div><div class="v">completar</div></div>')+'</div>'
+    +'<div class="ufoot"><span>'+n+' de '+accs.length+' redes con datos</span><span>'+(fe?'medido '+esc(fdate(fe)):'sin mediciones')+'</span></div></article>';
 }
 function renderCuentas(){
   var C=Array.isArray(MET.cuentas)?MET.cuentas:[];
   var conDatos=C.filter(function(a){return serie(a).length;});
-  var tot=0,prev=0,comp=0,yt=null;
+  var tot=0,prev=0,comp=0,yt=0,hasYt=false;
   conDatos.forEach(function(a){var s=serie(a); tot+=+s[s.length-1].seg;
     if(s.length>1){prev+=+s[s.length-2].seg; comp+=+s[s.length-1].seg;}
-    if(a.plataforma==="YouTube"&&yt==null) yt=+s[s.length-1].seg;});
-  set("rk-aud",nfmt(tot)); set("rk-yt",yt==null?"—":nfmt(yt)); set("rk-acc",conDatos.length+" / "+C.length);
+    if(a.plataforma==="YouTube"){yt+=+s[s.length-1].seg; hasYt=true;}});
+  set("rk-aud",nfmt(tot)); set("rk-yt",hasYt?nfmt(yt):"—"); set("rk-acc",conDatos.length+" / "+C.length);
   set("rk-cre",prev?((comp-prev>=0?"+":"")+((comp-prev)/prev*100).toFixed(1).replace(".",",")+"%"):"—");
-  var order=C.slice().sort(function(a,b){var sa=serie(a),sb=serie(b);
-    var va=sa.length?+sa[sa.length-1].seg:-1, vb=sb.length?+sb[sb.length-1].seg:-1; return vb-va;});
-  document.getElementById("acc-grid").innerHTML=order.length?order.map(accHTML).join(""):'<p class="empty">Todavía no hay cuentas cargadas.</p>';
+  var groups=UNITS.map(function(U){return {U:U,a:[]};}), otros=[];
+  C.forEach(function(a){var U=unitOf(a); var g=U&&groups.filter(function(x){return x.U===U;})[0]; if(g) g.a.push(a); else otros.push(a);});
+  if(otros.length) groups.push({U:{k:"otros",nombre:"Otras cuentas",mono:"✦",c1:"#1c2a40",c2:"#0d1626",acc:"#9fe9ff",tag:"sin unidad"},a:otros});
+  document.getElementById("acc-grid").innerHTML=groups.map(function(g){return unitHTML(g.U,g.a);}).join("");
 }
 function lk(lbl,u){ return '<a class="lk2'+(u?'':' off')+'" href="'+esc(u||"#")+'" target="_blank" rel="noopener" title="'+lbl+'">'+lbl+'</a>'; }
 function colEstado(e){ for(var i=0;i<ESTADOS.length;i++){ if(norm(ESTADOS[i][0])===norm(e)) return ESTADOS[i][1]; } return "#657a8f"; }
