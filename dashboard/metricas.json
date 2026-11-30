@@ -1,5 +1,5 @@
 {
-  "actualizado": "27 nov 2026",
+  "actualizado": "30 nov 2026",
   "cuentas": [
     {
       "cuenta": "René Boiero",
@@ -25,6 +25,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-11-30",
+          "seg": 30500,
+          "pub": 1652,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -39,6 +48,15 @@
           "f": "2026-11-27",
           "seg": 399,
           "pub": 4,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-11-30",
+          "seg": 759,
+          "pub": 6,
           "alc": null,
           "vis": null,
           "int": null,
@@ -61,6 +79,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-11-30",
+          "seg": 2260,
+          "pub": 210,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -73,6 +100,15 @@
       "serie": [
         {
           "f": "2026-11-27",
+          "seg": 435,
+          "pub": null,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-11-30",
           "seg": 435,
           "pub": null,
           "alc": null,
@@ -97,6 +133,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-11-30",
+          "seg": 1411,
+          "pub": 18,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -109,6 +154,15 @@
       "serie": [
         {
           "f": "2026-11-27",
+          "seg": 414,
+          "pub": 13,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-11-30",
           "seg": 414,
           "pub": 13,
           "alc": null,
@@ -133,6 +187,15 @@
           "vis": 32,
           "int": 3,
           "hrs": null
+        },
+        {
+          "f": "2026-11-30",
+          "seg": 35,
+          "pub": 2,
+          "alc": 40,
+          "vis": 56,
+          "int": 3,
+          "hrs": null
         }
       ]
     },
@@ -146,6 +209,15 @@
         {
           "f": "2026-11-27",
           "seg": 1242,
+          "pub": 467,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-11-30",
+          "seg": 1244,
           "pub": 467,
           "alc": null,
           "vis": null,
@@ -169,6 +241,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-11-30",
+          "seg": 372,
+          "pub": 211,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -178,7 +259,17 @@
       "unidad": "René",
       "handle": "/ReneBoiero",
       "url": "https://www.facebook.com/ReneBoiero",
-      "serie": []
+      "serie": [
+        {
+          "f": "2026-11-30",
+          "seg": 48000,
+          "pub": null,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        }
+      ]
     },
     {
       "cuenta": "ESER",
@@ -195,6 +286,15 @@
           "vis": 346,
           "int": null,
           "hrs": 66
+        },
+        {
+          "f": "2026-11-30",
+          "seg": 65,
+          "pub": 1,
+          "alc": null,
+          "vis": 460,
+          "int": null,
+          "hrs": 89
         }
       ]
     }
@@ -212,7 +312,7 @@
       "tt": "",
       "m": {},
       "med": "",
-      "nota": ""
+      "nota": "3 camaras + audio"
     },
     {
       "n": "Gladys Sastre",
@@ -226,7 +326,7 @@
       "tt": "",
       "m": {},
       "med": "",
-      "nota": ""
+      "nota": "Carpeta: GLADIS"
     },
     {
       "n": "Daniel Elbittar",
@@ -240,7 +340,7 @@
       "tt": "",
       "m": {},
       "med": "",
-      "nota": ""
+      "nota": "Carpeta: DANIEL_BUITAR_ACTOR"
     },
     {
       "n": "Alicia Jaziz",
@@ -268,7 +368,7 @@
       "tt": "",
       "m": {},
       "med": "",
-      "nota": ""
+      "nota": "Carpeta: JESUS_VITAR; confirmar apellido e IG"
     },
     {
       "n": "Quetty Pasquel",
@@ -282,7 +382,7 @@
       "tt": "",
       "m": {},
       "med": "",
-      "nota": ""
+      "nota": "Carpeta: KETTY"
     },
     {
       "n": "Maribel Barberena",
@@ -422,7 +522,7 @@
       "tt": "",
       "m": {},
       "med": "",
-      "nota": ""
+      "nota": "Audio procesado (frases para reels)"
     },
     {
       "n": "Kike Santander",
@@ -436,7 +536,7 @@
       "tt": "",
       "m": {},
       "med": "",
-      "nota": ""
+      "nota": "Audio procesado (frases para reels)"
     },
     {
       "n": "Nicolas Coronado",
@@ -449,13 +549,13 @@
       "sp": "https://open.spotify.com/episode/6yQoms2fEnccjyxmOOAukt",
       "tt": "",
       "m": {
-        "vyt": 347,
-        "lyt": 34,
-        "cyt": 4,
-        "rsp": 32
+        "vyt": 471,
+        "lyt": 44,
+        "cyt": 5,
+        "rsp": 56
       },
-      "med": "2026-11-27",
-      "nota": "Ep. 01 en Spotify"
+      "med": "2026-11-30",
+      "nota": "Ep. 01 (1h 09min). YouTube: 471 vistas, 44 likes, 5 comentarios, CTR miniatura 5,1%, duracion media 14:00. Spotify: 56 escuchas y descargas, 26h 51min, 3 comentarios"
     },
     {
       "n": "Joaquin de Luz",
@@ -469,7 +569,7 @@
       "tt": "",
       "m": {},
       "med": "",
-      "nota": ""
+      "nota": "Audio procesado (frases para reels)"
     },
     {
       "n": "Mariana Asan",
@@ -483,7 +583,7 @@
       "tt": "",
       "m": {},
       "med": "",
-      "nota": ""
+      "nota": "Audio procesado (frases para reels)"
     },
     {
       "n": "Pola Jankowska",
