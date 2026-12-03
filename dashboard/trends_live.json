@@ -1,9 +1,48 @@
 {
-  "actualizado": "14 oct 2026",
-  "fuente": "Google Trends — búsquedas del día",
+  "actualizado": "3 dic 2026",
+  "fuente": "Google Trends - busquedas del dia",
   "geos": [
-    { "g": "AR", "items": ["la isla del sol", "terremoto", "crónica", "betano", "roña castro", "character ai", "diario olé", "sebastián villa", "pamela david"] },
-    { "g": "CR", "items": ["latinoamérica", "carlos barahona", "nayib bukele", "josé giacone", "terremoto", "marcel hernández", "combustible", "fiscal general", "aguinaldo"] },
-    { "g": "ES", "items": ["apagón", "aryna sabalenka", "joyería", "álex gonzález", "olga moreno", "peatón", "sira martínez", "anabel pantoja", "deuda pública"] }
+    {
+      "g": "AR",
+      "items": [
+        "selena grande",
+        "limpieza",
+        "cobertura",
+        "croacia sub-17 - argentina sub-17",
+        "7 de diciembre es feriado",
+        "zanja",
+        "bitcoin usd",
+        "faecys",
+        "poder judicial santa fe"
+      ]
+    },
+    {
+      "g": "CR",
+      "items": [
+        "caja costarricense de seguro social",
+        "cruz roja",
+        "washington ortega",
+        "cartaginés - lda",
+        "eclipse solar",
+        "brasileirao",
+        "chi mcbride",
+        "pelicans - lakers",
+        "liga"
+      ]
+    },
+    {
+      "g": "ES",
+      "items": [
+        "abadal",
+        "comité europeo de las regiones",
+        "josé antonio marina",
+        "dune 3",
+        "palacio del capricho",
+        "max verstappen",
+        "mauricio pochettino",
+        "nueva variante covid",
+        "cloudflare"
+      ]
+    }
   ]
 }
