@@ -1,5 +1,5 @@
 {
-  "actualizado": "30 nov 2026",
+  "actualizado": "3 dic 2026",
   "cuentas": [
     {
       "cuenta": "René Boiero",
@@ -34,6 +34,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-03",
+          "seg": 30600,
+          "pub": 1655,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -61,6 +70,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-03",
+          "seg": 728,
+          "pub": 7,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -82,6 +100,15 @@
         },
         {
           "f": "2026-11-30",
+          "seg": 2260,
+          "pub": 210,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-03",
           "seg": 2260,
           "pub": 210,
           "alc": null,
@@ -115,6 +142,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-03",
+          "seg": 437,
+          "pub": null,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -142,6 +178,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-03",
+          "seg": 1305,
+          "pub": 16,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -149,8 +194,8 @@
       "cuenta": "Fundación Almas",
       "plataforma": "Instagram",
       "unidad": "Fundación Almas",
-      "handle": "@fundacion_almas_argentina",
-      "url": "https://www.instagram.com/fundacion_almas_argentina/",
+      "handle": "@almas_fundacion",
+      "url": "https://www.instagram.com/almas_fundacion/",
       "serie": [
         {
           "f": "2026-11-27",
@@ -164,6 +209,15 @@
         {
           "f": "2026-11-30",
           "seg": 414,
+          "pub": 13,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-03",
+          "seg": 415,
           "pub": 13,
           "alc": null,
           "vis": null,
@@ -196,6 +250,15 @@
           "vis": 56,
           "int": 3,
           "hrs": null
+        },
+        {
+          "f": "2026-12-03",
+          "seg": 42,
+          "pub": 2,
+          "alc": 62,
+          "vis": 101,
+          "int": 3,
+          "hrs": null
         }
       ]
     },
@@ -219,6 +282,15 @@
           "f": "2026-11-30",
           "seg": 1244,
           "pub": 467,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-03",
+          "seg": 1245,
+          "pub": 469,
           "alc": null,
           "vis": null,
           "int": null,
@@ -250,6 +322,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-03",
+          "seg": 373,
+          "pub": 209,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -262,6 +343,15 @@
       "serie": [
         {
           "f": "2026-11-30",
+          "seg": 48000,
+          "pub": null,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-03",
           "seg": 48000,
           "pub": null,
           "alc": null,
@@ -295,6 +385,15 @@
           "vis": 460,
           "int": null,
           "hrs": 89
+        },
+        {
+          "f": "2026-12-03",
+          "seg": 81,
+          "pub": 6,
+          "alc": null,
+          "vis": 2700,
+          "int": null,
+          "hrs": 150
         }
       ]
     }
@@ -514,15 +613,20 @@
       "n": "Ines Sheero",
       "donde": "Sesiones previas",
       "drive": "",
-      "estado": "Listo para publicar",
-      "fpub": "",
-      "yt": "",
+      "estado": "Publicado",
+      "fpub": "2026-12-02",
+      "yt": "https://www.youtube.com/watch?v=aZMJfqsufvw",
       "ig": "",
-      "sp": "",
+      "sp": "https://open.spotify.com/episode/3Q6fHMcHulcV9Du6ukWKlM",
       "tt": "",
-      "m": {},
-      "med": "",
-      "nota": "Audio procesado (frases para reels)"
+      "m": {
+        "vyt": 184,
+        "lyt": 9,
+        "cyt": 1,
+        "rsp": 12
+      },
+      "med": "2026-12-03",
+      "nota": "Ep. 02 (1h 04min). Publicado 2-dic en YouTube y Spotify. YT: 184 vistas, 9 likes, 1 comentario. Spotify: 12 escuchas y descargas, 6h 38min. Cross-promo con 'Te Tengo Un Cuento'."
     },
     {
       "n": "Kike Santander",
@@ -549,12 +653,12 @@
       "sp": "https://open.spotify.com/episode/6yQoms2fEnccjyxmOOAukt",
       "tt": "",
       "m": {
-        "vyt": 471,
-        "lyt": 44,
-        "cyt": 5,
+        "vyt": 570,
+        "lyt": 46,
+        "cyt": 7,
         "rsp": 56
       },
-      "med": "2026-11-30",
+      "med": "2026-12-03",
       "nota": "Ep. 01 (1h 09min). YouTube: 471 vistas, 44 likes, 5 comentarios, CTR miniatura 5,1%, duracion media 14:00. Spotify: 56 escuchas y descargas, 26h 51min, 3 comentarios"
     },
     {
