@@ -1,5 +1,5 @@
 {
-  "actualizado": "7 dic 2026",
+  "actualizado": "9 dic 2026",
   "cuentas": [
     {
       "cuenta": "René Boiero",
@@ -52,6 +52,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-09",
+          "seg": 31000,
+          "pub": 1659,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -97,6 +106,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-09",
+          "seg": 750,
+          "pub": 9,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -136,6 +154,15 @@
         },
         {
           "f": "2026-12-07",
+          "seg": 2260,
+          "pub": 210,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-09",
           "seg": 2260,
           "pub": 210,
           "alc": null,
@@ -187,6 +214,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-09",
+          "seg": 437,
+          "pub": null,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -228,6 +264,15 @@
           "f": "2026-12-07",
           "seg": 1234,
           "pub": 18,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-09",
+          "seg": 1281,
+          "pub": 19,
           "alc": null,
           "vis": null,
           "int": null,
@@ -277,6 +322,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-09",
+          "seg": 416,
+          "pub": 15,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -322,6 +376,15 @@
           "vis": 220,
           "int": 3,
           "hrs": null
+        },
+        {
+          "f": "2026-12-09",
+          "seg": 59,
+          "pub": 2,
+          "alc": 116,
+          "vis": 244,
+          "int": 3,
+          "hrs": null
         }
       ]
     },
@@ -363,6 +426,15 @@
           "f": "2026-12-07",
           "seg": 1248,
           "pub": 470,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-09",
+          "seg": 1249,
+          "pub": 471,
           "alc": null,
           "vis": null,
           "int": null,
@@ -412,6 +484,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-09",
+          "seg": 371,
+          "pub": 211,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -442,6 +523,15 @@
         },
         {
           "f": "2026-12-07",
+          "seg": 48000,
+          "pub": null,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-09",
           "seg": 48000,
           "pub": null,
           "alc": null,
@@ -493,6 +583,15 @@
           "vis": 6600,
           "int": null,
           "hrs": 401
+        },
+        {
+          "f": "2026-12-09",
+          "seg": 111,
+          "pub": 8,
+          "alc": null,
+          "vis": 7400,
+          "int": null,
+          "hrs": 577
         }
       ]
     }
@@ -719,13 +818,13 @@
       "sp": "https://open.spotify.com/episode/3Q6fHMcHulcV9Du6ukWKlM",
       "tt": "",
       "m": {
-        "vyt": 2064,
-        "lyt": 34,
-        "cyt": 4,
-        "rsp": 82
+        "vyt": 2700,
+        "lyt": 51,
+        "cyt": 5,
+        "rsp": 99
       },
-      "med": "2026-12-07",
-      "nota": "Ep. 02 (1h 04min). Publicado 2-dic en YouTube y Spotify. YT: 2.064 vistas, 34 likes, 4 comentarios (vs 184/9/1 del 3-dic). Spotify: 82 escuchas y descargas, 33h 46min, 1 comentario. Fuerte traccion por Shorts. Cross-promo con 'Te Tengo Un Cuento'."
+      "med": "2026-12-09",
+      "nota": "Ep. 02 (1h 04min). Publicado 2-dic en YouTube y Spotify. YT: 2,7 K vistas, 51 likes, 5 comentarios (vs 2064/34/4 del 7-dic). Spotify: 99 escuchas y descargas (vs 82), 41h 31min, 1 comentario. Fuerte traccion por Shorts. Cross-promo con Te Tengo Un Cuento."
     },
     {
       "n": "Kike Santander",
@@ -752,13 +851,13 @@
       "sp": "https://open.spotify.com/episode/6yQoms2fEnccjyxmOOAukt",
       "tt": "",
       "m": {
-        "vyt": 731,
+        "vyt": 769,
         "lyt": 52,
         "cyt": 7,
         "rsp": 56
       },
-      "med": "2026-12-07",
-      "nota": "Ep. 01 (1h 09min). YouTube: 731 vistas, 52 likes, 7 comentarios (vs 570/46/7 del 3-dic). Spotify: 56 escuchas (sin dato fresco por episodio en el panel de Creators hoy; total del show 220 escuchas/30d)."
+      "med": "2026-12-09",
+      "nota": "Ep. 01 (1h 09min). YouTube: 769 vistas, 52 likes, 7 comentarios (vs 731/52/7 del 7-dic). Spotify: 56 (sin dato fresco por episodio en el panel de Creators hoy; total del show 244 escuchas/30d)."
     },
     {
       "n": "Joaquin de Luz",
