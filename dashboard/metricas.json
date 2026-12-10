@@ -1,5 +1,5 @@
 {
-  "actualizado": "9 dic 2026",
+  "actualizado": "10 dic 2026",
   "cuentas": [
     {
       "cuenta": "René Boiero",
@@ -61,6 +61,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-10",
+          "seg": 31000,
+          "pub": 1660,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -115,6 +124,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-10",
+          "seg": 762,
+          "pub": 10,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -163,6 +181,15 @@
         },
         {
           "f": "2026-12-09",
+          "seg": 2260,
+          "pub": 210,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-10",
           "seg": 2260,
           "pub": 210,
           "alc": null,
@@ -223,6 +250,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-10",
+          "seg": 437,
+          "pub": null,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -277,6 +313,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-10",
+          "seg": 1296,
+          "pub": 16,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -326,6 +371,15 @@
         {
           "f": "2026-12-09",
           "seg": 416,
+          "pub": 15,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-10",
+          "seg": 418,
           "pub": 15,
           "alc": null,
           "vis": null,
@@ -385,6 +439,15 @@
           "vis": 244,
           "int": 3,
           "hrs": null
+        },
+        {
+          "f": "2026-12-10",
+          "seg": 61,
+          "pub": 3,
+          "alc": 118,
+          "vis": 259,
+          "int": 3,
+          "hrs": null
         }
       ]
     },
@@ -435,6 +498,15 @@
           "f": "2026-12-09",
           "seg": 1249,
           "pub": 471,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-10",
+          "seg": 1249,
+          "pub": 472,
           "alc": null,
           "vis": null,
           "int": null,
@@ -493,6 +565,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-10",
+          "seg": 372,
+          "pub": 212,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -532,6 +613,15 @@
         },
         {
           "f": "2026-12-09",
+          "seg": 48000,
+          "pub": null,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-10",
           "seg": 48000,
           "pub": null,
           "alc": null,
@@ -592,6 +682,15 @@
           "vis": 7400,
           "int": null,
           "hrs": 577
+        },
+        {
+          "f": "2026-12-10",
+          "seg": 119,
+          "pub": 10,
+          "alc": null,
+          "vis": 7900,
+          "int": null,
+          "hrs": 684
         }
       ]
     }
@@ -643,15 +742,20 @@
       "n": "Alicia Jaziz",
       "donde": "Mexico (Cap 4)",
       "drive": "https://drive.google.com/drive/folders/1cLKy1mj29Z7m8UAoqutdDhDfz8FjxUxj",
-      "estado": "Material bruto",
-      "fpub": "",
-      "yt": "",
+      "estado": "Publicado",
+      "fpub": "2026-12-09",
+      "yt": "https://www.youtube.com/watch?v=Wwv-tVkBA6U",
       "ig": "",
-      "sp": "",
+      "sp": "https://open.spotify.com/episode/1PJPdyE2P0xo9jNoy5gYM5",
       "tt": "",
-      "m": {},
-      "med": "",
-      "nota": ""
+      "m": {
+        "vyt": 56,
+        "lyt": 5,
+        "cyt": 2,
+        "rsp": 8
+      },
+      "med": "2026-12-10",
+      "nota": "Ep. 03 (43:46). Publicado 9-dic en YouTube y Spotify. YT: 56 vistas, 5 likes, 2 comentarios. Spotify: 8 escuchas, 2h47min. Editado del material de Mexico (Cap 4)."
     },
     {
       "n": "Jesus Elbittar (a confirmar)",
@@ -818,13 +922,13 @@
       "sp": "https://open.spotify.com/episode/3Q6fHMcHulcV9Du6ukWKlM",
       "tt": "",
       "m": {
-        "vyt": 2700,
-        "lyt": 51,
+        "vyt": 3100,
+        "lyt": 58,
         "cyt": 5,
         "rsp": 99
       },
-      "med": "2026-12-09",
-      "nota": "Ep. 02 (1h 04min). Publicado 2-dic en YouTube y Spotify. YT: 2,7 K vistas, 51 likes, 5 comentarios (vs 2064/34/4 del 7-dic). Spotify: 99 escuchas y descargas (vs 82), 41h 31min, 1 comentario. Fuerte traccion por Shorts. Cross-promo con Te Tengo Un Cuento."
+      "med": "2026-12-10",
+      "nota": "Ep. 02 (1h 04min). Publicado 2-dic en YouTube y Spotify. YT: 3,1 K vistas, 58 likes, 5 comentarios (vs 2.700/51/5 del 9-dic). Spotify: 99 escuchas (total show 259/30d). Fuerte traccion por Shorts. Cross-promo con 'Te Tengo Un Cuento'."
     },
     {
       "n": "Kike Santander",
@@ -851,13 +955,13 @@
       "sp": "https://open.spotify.com/episode/6yQoms2fEnccjyxmOOAukt",
       "tt": "",
       "m": {
-        "vyt": 769,
-        "lyt": 52,
+        "vyt": 794,
+        "lyt": 54,
         "cyt": 7,
         "rsp": 56
       },
-      "med": "2026-12-09",
-      "nota": "Ep. 01 (1h 09min). YouTube: 769 vistas, 52 likes, 7 comentarios (vs 731/52/7 del 7-dic). Spotify: 56 (sin dato fresco por episodio en el panel de Creators hoy; total del show 244 escuchas/30d)."
+      "med": "2026-12-10",
+      "nota": "Ep. 01 (1h 09min). YouTube: 794 vistas, 54 likes, 7 comentarios (vs 769/52/7 del 9-dic). Spotify: 56 (total del show 259 escuchas/30d)."
     },
     {
       "n": "Joaquin de Luz",

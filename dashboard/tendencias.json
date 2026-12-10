@@ -1,47 +1,47 @@
 {
-  "actualizado": "9 dic 2026",
+  "actualizado": "10 dic 2026",
   "temas": [
     {
       "t": "\"Human\", palabra del año 2026",
       "donde": "Mundo · Redes",
-      "que": "El Cambridge Dictionary eligió \"human\" como palabra del año 2026 (anunciada el 18-nov) por el salto de búsquedas en plena era de la IA; otros diccionarios coronaron \"doomscrolling\" y \"maxxing\": todas señalan la ansiedad por lo humano frente a la máquina.",
-      "alma": "Lo esencialmente humano —la presencia, el alma, el vínculo real— es lo único que una IA no puede imitar. ESER existe para bajar esa verdad a tierra, con coherencia y sin miedo a la tecnología.",
-      "idea": "Vivo o reel \"¿qué nos hace humanos en la era de la IA?\", cruzándolo con el Ep01 de Nicolás Coronado (soltar la máscara, ser el diferente) o una frase fuerte de René."
+      "que": "El Cambridge Dictionary eligió \"human\" como palabra de 2026, como reaccion al avance de la IA y a la necesidad de reafirmar lo humano (tambien suenan 'slop' y 'rage bait').",
+      "alma": "Nombrar lo humano es el corazon de ESER: en la era de los algoritmos y las mascaras, volver al alma y a lo autentico.",
+      "idea": "Vivo o episodio '¿Que nos hace humanos?' cruzandolo con Alicia Jaziz (quitarse la mascara) o Pola Jankowska (el regreso al alma)."
     },
     {
-      "t": "La soledad de diciembre",
+      "t": "Solos, pero con hambre de vinculo",
       "donde": "Mundo",
-      "que": "Informes de salud mental de esta temporada (LifeStance, SAMHSA, Mental Health Foundation) muestran picos de soledad y sobrecarga emocional en las fiestas de fin de año.",
-      "alma": "Diciembre también puede ser reencuentro con uno mismo: foco en la esperanza, el autocuidado y los vínculos que sostienen; nunca desde el dramatismo, sí desde la compañía.",
-      "idea": "Serie corta \"cómo habitar diciembre con el alma en paz\"; cruce con Pola Jankowska (el regreso al alma frente a las relaciones líquidas y la hiperindependencia)."
+      "que": "Encuestas 2026 muestran gente que 'corta vinculos' y a la vez anhela conexion real; la soledad sigue siendo tema de salud publica (OCDE / World Happiness Report).",
+      "alma": "El alma se sana en el encuentro; distinguir el silencio que protege del que aisla, sin culpa.",
+      "idea": "Episodio sobre vinculos, perdon y soledad; cruzar con Gabriela Mattea (Gestalt, vinculos) o Dra. Gabriela Morales."
     },
     {
-      "t": "La Gen Z y la compañía de la IA",
+      "t": "La conexion humana vale mas en la era de la IA",
       "donde": "Mundo · Redes",
-      "que": "Estudios recientes (nov 2026) indican que más de un tercio de la Gen Z recurre a la IA para compañía o amistad, y crece el debate por los \"compañeros espirituales\" con IA.",
-      "alma": "La tecnología puede acompañar, pero no reemplaza el encuentro del alma con otro ser humano. Discernir sin demonizar: usar la herramienta sin perder el contacto real.",
-      "idea": "Episodio o vivo \"¿puede una IA acompañar al alma?\"; cruce con Gabriela Mattea (Gestalt, vínculos y soledad) o con el eje salud mental de Diego Ghersevich."
+      "que": "Foros como el WEF e investigadores advierten que, cuanto mas se automatiza, mas valioso y escaso se vuelve el contacto humano real; crecen las 'companias' de IA.",
+      "alma": "La tecnologia puede acercar, pero el abrazo, la escucha y la presencia no se delegan.",
+      "idea": "Episodio '¿Puede una IA acompanar el alma?'; cruzar con Kike Santander (musica para sanar) o el eje salud mental."
     },
     {
-      "t": "La Gen Z vuelve a lo espiritual",
+      "t": "Rituales de bienestar: luna, sonido y silencio",
+      "donde": "Redes",
+      "que": "Las tendencias de bienestar 2026-2027 (banos de sonido, ceremonias de luna llena, introspeccion y naturaleza) siguen creciendo frente al cansancio digital.",
+      "alma": "El ritual como pausa sagrada: no una moda, sino un reencuentro con lo esencial.",
+      "idea": "Vivo 'pausa y ritual' con Susana Weisleder (espacios sagrados) o Quetty Pasquel (ciclos y astrologia)."
+    },
+    {
+      "t": "Diciembre que pesa: salud mental en las fiestas",
       "donde": "Mundo · Redes",
-      "que": "Las tendencias culturales 2026 describen un regreso de los jóvenes a la fe y a las prácticas espirituales como respuesta a la ansiedad digital y la falta de sentido.",
-      "alma": "Es exactamente el puente de ESER: una espiritualidad encarnada, que conversa con la vida real y no le teme a las preguntas grandes.",
-      "idea": "Reel \"la nueva espiritualidad de una generación\" con René; cruce con Susana Weisleder (misticismo y Cábala) o Nicolás Coronado (autoconocimiento)."
+      "que": "Fin de ano dispara ansiedad, duelo y expectativas; crece la conversacion sobre como cuidar la salud mental durante las fiestas.",
+      "alma": "Honrar lo que duele en diciembre; esperanza que no niega el dolor, sino que lo acompana.",
+      "idea": "Episodio o vivo 'como llegar entero a fin de ano'; cruzar con Dr. Claudio Dubersarsky (acompanar tambien es sanar) o, con mucho tacto, Ligia Madrigal (duelo)."
     },
     {
-      "t": "Bienestar 2026: calmar el sistema nervioso",
-      "donde": "Mundo",
-      "que": "La Global Wellness Summit y los reportes de medicina del estilo de vida ponen 2026 bajo el lema de regular el sistema nervioso, el descanso real y el detox digital.",
-      "alma": "El silencio, la respiración y la presencia son el camino más corto de vuelta al alma. Menos ruido, más raíz.",
-      "idea": "Micro-meditación en Short \"3 minutos para volver a vos\"; cruce con Gaby Vargas (certificada en HeartMath) o la Dra. Gabriela Morales (cuerpo, emoción y conciencia)."
-    },
-    {
-      "t": "Fin de año: balance y gratitud",
+      "t": "Menos ruido, mas presente",
       "donde": "Mundo · Redes",
-      "que": "Diciembre dispara la conversación sobre cierres de ciclo, gratitud y propósitos; la gratitud aparece con respaldo creciente en el bienestar emocional.",
-      "alma": "Agradecer y soltar como práctica del alma antes del nuevo año: mirar lo vivido con ternura y elegir con qué quedarse.",
-      "idea": "Vivo de cierre \"balance del alma 2026\" con René, invitando a la comunidad a compartir su palabra del año en comentarios y stories."
+      "que": "Frente a la sobrecarga de contenido 'slop' y rage bait, crece el deseo de desconexion consciente y atencion plena.",
+      "alma": "Salir del piloto automatico para volver al aqui y ahora: lo simple como camino.",
+      "idea": "Reel o episodio con Tati Ballesteros ('romper con el piloto automatico') o Nicolas Coronado."
     }
   ]
 }
