@@ -16,3 +16,5 @@ pipeline/transcripts/
 __pycache__/
 *.pyc
 node_modules/
+# temporales del radar
+.radar_tmp/
