@@ -1,5 +1,5 @@
 {
-  "actualizado": "14 dic 2026",
+  "actualizado": "18 dic 2026",
   "cuentas": [
     {
       "cuenta": "René Boiero",
@@ -79,6 +79,24 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-17",
+          "seg": 31300,
+          "pub": 1664,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-18",
+          "seg": 31300,
+          "pub": 1665,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -151,6 +169,24 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-17",
+          "seg": 903,
+          "pub": 13,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-18",
+          "seg": 895,
+          "pub": 13,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -217,6 +253,24 @@
         },
         {
           "f": "2026-12-14",
+          "seg": 2270,
+          "pub": 210,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-17",
+          "seg": 2270,
+          "pub": 210,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-18",
           "seg": 2270,
           "pub": 210,
           "alc": null,
@@ -295,6 +349,24 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-17",
+          "seg": 438,
+          "pub": null,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-18",
+          "seg": 438,
+          "pub": null,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -367,6 +439,24 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-17",
+          "seg": 1268,
+          "pub": 20,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-18",
+          "seg": 1297,
+          "pub": 21,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -433,6 +523,24 @@
         },
         {
           "f": "2026-12-14",
+          "seg": 419,
+          "pub": 15,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-17",
+          "seg": 419,
+          "pub": 15,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-18",
           "seg": 419,
           "pub": 15,
           "alc": null,
@@ -511,6 +619,24 @@
           "vis": 322,
           "int": 1,
           "hrs": null
+        },
+        {
+          "f": "2026-12-17",
+          "seg": 68,
+          "pub": 4,
+          "alc": null,
+          "vis": 388,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-18",
+          "seg": 68,
+          "pub": 4,
+          "alc": 145,
+          "vis": 401,
+          "int": 1,
+          "hrs": null
         }
       ]
     },
@@ -579,6 +705,24 @@
           "f": "2026-12-14",
           "seg": 1251,
           "pub": 474,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-17",
+          "seg": 1251,
+          "pub": 475,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-18",
+          "seg": 1251,
+          "pub": 476,
           "alc": null,
           "vis": null,
           "int": null,
@@ -655,6 +799,24 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-17",
+          "seg": 376,
+          "pub": 213,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-18",
+          "seg": 377,
+          "pub": 213,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -712,6 +874,24 @@
         },
         {
           "f": "2026-12-14",
+          "seg": 48000,
+          "pub": null,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-17",
+          "seg": 48000,
+          "pub": null,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-18",
           "seg": 48000,
           "pub": null,
           "alc": null,
@@ -790,6 +970,24 @@
           "vis": 12200,
           "int": null,
           "hrs": 893
+        },
+        {
+          "f": "2026-12-17",
+          "seg": 155,
+          "pub": 14,
+          "alc": null,
+          "vis": 15600,
+          "int": null,
+          "hrs": 1000
+        },
+        {
+          "f": "2026-12-18",
+          "seg": 187,
+          "pub": 15,
+          "alc": null,
+          "vis": 18000,
+          "int": null,
+          "hrs": 1100
         }
       ]
     }
@@ -848,13 +1046,13 @@
       "sp": "https://open.spotify.com/episode/1PJPdyE2P0xo9jNoy5gYM5",
       "tt": "",
       "m": {
-        "vyt": 3900,
+        "vyt": 4670,
         "lyt": 10,
         "cyt": 2,
-        "rsp": 43
+        "rsp": 68
       },
-      "med": "2026-12-14",
-      "nota": "Ep. 03 (43:46). Publicado 9-dic. Medicion 14-dic: YT 3,9K vistas, 10 likes, 2 comentarios; Spotify 43 escuchas y descargas (14h45min). Fuerte traccion por Shorts. Ventana de amplificacion abierta."
+      "med": "2026-12-18",
+      "nota": "Ep. 03 (43:46). Publicado 9-dic. Medicion 18-dic: YT 4.670 vistas / 10 likes (sin re-verificar hoy) / 2 comentarios; Spotify 68 escuchas (audiencia 38). Ventana de amplificacion abierta."
     },
     {
       "n": "Jesus Elbittar (a confirmar)",
@@ -944,15 +1142,15 @@
       "n": "Pilar Cisneros Gallo",
       "donde": "Sesiones previas",
       "drive": "https://drive.google.com/file/d/17b8t9wtxy7CMwmDiQO7_omIEtYAowmvu/view",
-      "estado": "Listo para publicar",
-      "fpub": "",
+      "estado": "Programado",
+      "fpub": "2026-12-23",
       "yt": "",
       "ig": "",
       "sp": "",
       "tt": "",
       "m": {},
       "med": "",
-      "nota": ""
+      "nota": "Ep. 05 'La dama de hierro tambien llora'. PROGRAMADO: estreno 23-dic-2026 en YouTube y Spotify (54:27). Angulo humano, sin carga partidaria."
     },
     {
       "n": "Dr. Luis Corrales",
@@ -1021,13 +1219,13 @@
       "sp": "https://open.spotify.com/episode/3Q6fHMcHulcV9Du6ukWKlM",
       "tt": "",
       "m": {
-        "vyt": 3800,
-        "lyt": 65,
+        "vyt": 4649,
+        "lyt": 68,
         "cyt": 5,
-        "rsp": 111
+        "rsp": 132
       },
-      "med": "2026-12-14",
-      "nota": "Ep. 02 (1h 04min). Publicado 2-dic. Medicion 14-dic: YT 3,8K vistas, 65 likes, 5 comentarios; Spotify 111 escuchas y descargas. Cross-promo con 'Te Tengo Un Cuento'."
+      "med": "2026-12-18",
+      "nota": "Ep. 02 (1h04min). Publicado 2-dic. Medicion 18-dic: YT 4.649 vistas / 68 likes (sin re-verificar hoy) / 5 comentarios; Spotify 132 escuchas (audiencia 76). Cross-promo 'Te Tengo Un Cuento'."
     },
     {
       "n": "Kike Santander",
@@ -1054,13 +1252,13 @@
       "sp": "https://open.spotify.com/episode/6yQoms2fEnccjyxmOOAukt",
       "tt": "",
       "m": {
-        "vyt": 866,
-        "lyt": 57,
+        "vyt": 910,
+        "lyt": 60,
         "cyt": 7,
-        "rsp": 167
+        "rsp": 181
       },
-      "med": "2026-12-14",
-      "nota": "Ep. 01 (1h 09min). Publicado 25-nov. Medicion 14-dic: YT 866 vistas, 57 likes, 7 comentarios; Spotify 167 escuchas y descargas. Primer episodio; base de la curva."
+      "med": "2026-12-18",
+      "nota": "Ep. 01 (1h09min). Publicado 25-nov. Medicion 18-dic: YT 910 vistas / 60 likes (sin re-verificar hoy) / 7 comentarios; Spotify 181 escuchas (audiencia 99). Base de la curva."
     },
     {
       "n": "Joaquin de Luz",
@@ -1290,15 +1488,20 @@
       "n": "Dr. Claudio Dubersarsky",
       "donde": "Sesiones previas",
       "drive": "",
-      "estado": "Listo para publicar",
-      "fpub": "",
-      "yt": "",
+      "estado": "Publicado",
+      "fpub": "2026-12-16",
+      "yt": "https://www.youtube.com/watch?v=oLkH2orM_Kc",
       "ig": "",
       "sp": "",
       "tt": "",
-      "m": {},
-      "med": "",
-      "nota": ""
+      "m": {
+        "vyt": 340,
+        "lyt": 13,
+        "cyt": 3,
+        "rsp": 18
+      },
+      "med": "2026-12-18",
+      "nota": "Ep. 04 (1h11min). Publicado 16-dic. Medicion 18-dic: YT 340 vistas / 13 likes (sin re-verificar hoy) / 3 comentarios; Spotify 18 escuchas (audiencia 13). Fuerte traccion por Short 'La mente positiva te puede salvar' (2,0K vis primeras 17h, 73% visto medio, 48 likes). Ventana de amplificacion abierta."
     },
     {
       "n": "Marisa Hirtz",

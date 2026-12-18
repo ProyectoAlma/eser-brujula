@@ -1,47 +1,47 @@
 {
-  "actualizado": "14 dic 2026",
+  "actualizado": "18 dic 2026",
   "temas": [
     {
-      "t": "'Human', palabra del año 2026",
+      "t": "La soledad no deseada, tema de salud mental",
       "donde": "Mundo · Redes",
-      "que": "El Cambridge Dictionary eligio 'human' como palabra de 2026 (anunciada en noviembre) como reaccion al avance de la IA; las listas de otros diccionarios (Collins 'mogging', Oxford) apuntan al mismo clima de angustia en la era de la IA.",
-      "alma": "En un ano marcado por los algoritmos, el lenguaje elige lo humano. ESER nombra justo eso: volver al alma y a lo autentico, detras de las mascaras.",
-      "idea": "Vivo '¿Que nos hace humanos?' cruzandolo con Alicia Jaziz (quitarse la mascara) o Pola Jankowska (el regreso al alma)."
+      "que": "Estudios de 2026 en Espana (SoledadES, Fundacion ONCE-AXA) muestran que la soledad no deseada y los problemas de salud mental se retroalimentan: la mitad de las personas con problemas de salud mental dicen sentirse solas, y la soledad crece entre las mujeres.",
+      "alma": "La soledad no deseada es una herida del alma que la hiperconexion no cura. ESER propone el vinculo real y la comunidad como camino de sanacion, desde la esperanza y sin dramatizar el dolor.",
+      "idea": "Vivo 'Reconectar: de la soledad al encuentro' con Gabriela Mattea (Gestalt, vinculos y soledad)."
     },
     {
-      "t": "La soledad de diciembre",
+      "t": "Amor con una maquina: la IA y los vinculos",
+      "donde": "Mundo · Redes",
+      "que": "En diciembre de 2026 se multiplican las notas (La Nacion, Publimetro, Cosmopolitan, Para Ti) sobre parejas virtuales de IA y dependencia emocional; un titulo lo resume: 'mas respuestas, menos conexion humana'.",
+      "alma": "La IA responde, pero no abraza. ESER invita a la coherencia: buscar el encuentro alma-a-alma donde de verdad habita, no en un espejo que nos devuelve solo lo que queremos oir.",
+      "idea": "Episodio 'Intimidad real en la era de la IA' con Pola Jankowska (relaciones liquidas y el regreso al alma) o Valeria Odetti (educacion y tecnologia con sentido)."
+    },
+    {
+      "t": "Neurowellness y longevidad con sentido",
       "donde": "Mundo",
-      "que": "Informes de salud mental de fin de ano (LifeStance 2026, Mental Health Foundation) muestran que millones sienten mas soledad y estres durante las fiestas.",
-      "alma": "Diciembre no es solo luces: para muchos es un umbral dificil. ESER acompana desde la esperanza y el reencuentro, sin dramatizar el dolor.",
-      "idea": "Episodio o vivo 'Acompanar en las fiestas' con Gabriela Mattea (Gestalt, vinculos y soledad), o un mensaje breve de Rene para quien pasa solo las fiestas."
+      "que": "El Global Wellness Summit publico sus 10 tendencias para 2026: emerge el 'neurowellness' (salud del cerebro y del sistema nervioso) y la longevidad se expande como gran conversacion del bienestar.",
+      "alma": "Cuidar el cuerpo y el cerebro sin cuidar el alma deja la ecuacion incompleta. ESER suma el proposito y la conciencia a la conversacion sobre vivir mas y mejor.",
+      "idea": "Episodio 'Cuerpo, mente y alma' con Dr. Claudio Dubersarsky (medicina con alma) o Gladys Sastre (medicina integrativa y longevidad)."
     },
     {
-      "t": "La IA que acompana (y sus limites)",
+      "t": "Cerrar el ano desde el alma",
+      "donde": "Redes · Mundo",
+      "que": "A mediados de diciembre de 2026 las redes se llenan de rituales de cierre, balance y gratitud; la psicologia los respalda como autocuidado emocional para recibir el ano nuevo con claridad.",
+      "alma": "Cerrar el ano no es solo hacer listas de propositos: es soltar, agradecer y volver a la esencia. El corazon de lo que ESER practica todo el ano.",
+      "idea": "Vivo de fin de ano 'Revision del alma: soltar y agradecer' con Rene y un invitado como Tati Ballesteros ('Honrar la Vida') o Nicolas Coronado."
+    },
+    {
+      "t": "El despertar espiritual de 2026",
       "donde": "Mundo · Redes",
-      "que": "Un estudio de Stanford HAI advierte que los 'companeros de IA' pueden agravar la soledad en usuarios vulnerables, pese a su promesa de compania.",
-      "alma": "Una IA puede escuchar, pero no abrazar el alma. ESER defiende el valor del vinculo humano real y presente.",
-      "idea": "Episodio sobre intimidad y presencia, cruzandolo con Pola Jankowska (relaciones liquidas y el regreso al alma)."
+      "que": "Medios y analisis de mercado describen 2026 como un ano de 'despertar espiritual': crece el interes por la meditacion, la fe se reconfigura entre los mas jovenes y el mercado de productos y servicios espirituales se expande.",
+      "alma": "La busqueda espiritual esta en alza, pero ESER distingue la espiritualidad encarnada de la de consumo: bajar el alma a tierra, no comprarla en un estante.",
+      "idea": "Episodio 'Espiritualidad real, no de vidriera' con Susana Weisleder (misticismo y Cabala) o Quetty Pasquel (astrologia como autoconocimiento)."
     },
     {
-      "t": "Calmar el sistema nervioso (neurowellness)",
-      "donde": "Mundo · Redes",
-      "que": "El Global Wellness Summit ubica el 'neurowellness' / regular el sistema nervioso entre las grandes tendencias de bienestar hacia 2026-2027.",
-      "alma": "Bajar del modo 'lucha o huida' para habitar el presente: la quietud como puerta al alma, no una metrica mas.",
-      "idea": "Meditacion o respiracion guiada con Rene, o cruce con Gaby Vargas (HeartMath, coherencia corazon-mente)."
-    },
-    {
-      "t": "El cansancio de 'optimizarse'",
-      "donde": "Redes",
-      "que": "Crece el rechazo a la cultura de la hiper-optimizacion ('maxxing', biohacking extremo): varios analisis de tendencias 2026 piden recuperar el disfrute por encima de las metricas.",
-      "alma": "Dejar de perseguirse para empezar a habitarse. ESER propone soltar el 'piloto automatico' y el exito superficial.",
-      "idea": "Cruce con Tati Ballesteros (salir del piloto automatico) o Nicolas Coronado (soltar el exito superficial)."
-    },
-    {
-      "t": "Balance y gratitud de fin de ano",
-      "donde": "Mundo · Redes",
-      "que": "Cierre de 2026: crecen las conversaciones de balance anual, gratitud y propositos; sigue el regreso de publicos jovenes a lo espiritual.",
-      "alma": "Diciembre como umbral: mirar el ano con gratitud y hacer un balance del alma, no solo de logros.",
-      "idea": "Vivo de cierre 'Balance del alma 2026' con Rene; invitar a la audiencia a compartir su palabra del ano."
+      "t": "Las mujeres, al centro del bienestar",
+      "donde": "Mundo",
+      "que": "Entre las tendencias 2026 del Global Wellness Summit, las mujeres pasan a protagonizar la conversacion del bienestar, de la salud hormonal a la inteligencia emocional, un giro que ya marca la agenda global.",
+      "alma": "Poner a las mujeres en el centro del bienestar es tambien escuchar su voz interior. ESER lo viene haciendo: historias de reinvencion, maternidad, paz y proposito.",
+      "idea": "Episodio 'La voz femenina del bienestar' con Gaby Vargas (inteligencia emocional) o Viviana Calderon (reinvencion y maternidad)."
     }
   ]
 }
