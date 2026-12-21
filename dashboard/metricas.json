@@ -1,5 +1,5 @@
 {
-  "actualizado": "18 dic 2026",
+  "actualizado": "21 dic 2026",
   "cuentas": [
     {
       "cuenta": "René Boiero",
@@ -97,6 +97,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-21",
+          "seg": 31300,
+          "pub": 1666,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -187,6 +196,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-21",
+          "seg": 1437,
+          "pub": 15,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -271,6 +289,15 @@
         },
         {
           "f": "2026-12-18",
+          "seg": 2270,
+          "pub": 210,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-21",
           "seg": 2270,
           "pub": 210,
           "alc": null,
@@ -367,6 +394,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-21",
+          "seg": 438,
+          "pub": null,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -452,6 +488,15 @@
         {
           "f": "2026-12-18",
           "seg": 1297,
+          "pub": 21,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-21",
+          "seg": 1345,
           "pub": 21,
           "alc": null,
           "vis": null,
@@ -547,6 +592,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-21",
+          "seg": 418,
+          "pub": 15,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -637,6 +691,15 @@
           "vis": 401,
           "int": 1,
           "hrs": null
+        },
+        {
+          "f": "2026-12-21",
+          "seg": 78,
+          "pub": 4,
+          "alc": 159,
+          "vis": 445,
+          "int": 0,
+          "hrs": null
         }
       ]
     },
@@ -721,6 +784,15 @@
         },
         {
           "f": "2026-12-18",
+          "seg": 1251,
+          "pub": 476,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-21",
           "seg": 1251,
           "pub": 476,
           "alc": null,
@@ -817,6 +889,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-21",
+          "seg": 380,
+          "pub": 214,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -892,6 +973,15 @@
         },
         {
           "f": "2026-12-18",
+          "seg": 48000,
+          "pub": null,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-21",
           "seg": 48000,
           "pub": null,
           "alc": null,
@@ -988,6 +1078,15 @@
           "vis": 18000,
           "int": null,
           "hrs": 1100
+        },
+        {
+          "f": "2026-12-21",
+          "seg": 335,
+          "pub": 16,
+          "alc": null,
+          "vis": 20500,
+          "int": null,
+          "hrs": 1100
         }
       ]
     }
@@ -1046,13 +1145,13 @@
       "sp": "https://open.spotify.com/episode/1PJPdyE2P0xo9jNoy5gYM5",
       "tt": "",
       "m": {
-        "vyt": 4670,
-        "lyt": 10,
+        "vyt": 4703,
+        "lyt": 11,
         "cyt": 2,
-        "rsp": 68
+        "rsp": 54
       },
-      "med": "2026-12-18",
-      "nota": "Ep. 03 (43:46). Publicado 9-dic. Medicion 18-dic: YT 4.670 vistas / 10 likes (sin re-verificar hoy) / 2 comentarios; Spotify 68 escuchas (audiencia 38). Ventana de amplificacion abierta."
+      "med": "2026-12-21",
+      "nota": "Ep. 03 (43:46). Publicado 9-dic. Medicion 21-dic: YT 4.703 vistas / 11 likes / 2 comentarios; Spotify 54 escuchas y descargas. Ventana de amplificacion abierta."
     },
     {
       "n": "Jesus Elbittar (a confirmar)",
@@ -1219,13 +1318,13 @@
       "sp": "https://open.spotify.com/episode/3Q6fHMcHulcV9Du6ukWKlM",
       "tt": "",
       "m": {
-        "vyt": 4649,
-        "lyt": 68,
+        "vyt": 4840,
+        "lyt": 75,
         "cyt": 5,
-        "rsp": 132
+        "rsp": 98
       },
-      "med": "2026-12-18",
-      "nota": "Ep. 02 (1h04min). Publicado 2-dic. Medicion 18-dic: YT 4.649 vistas / 68 likes (sin re-verificar hoy) / 5 comentarios; Spotify 132 escuchas (audiencia 76). Cross-promo 'Te Tengo Un Cuento'."
+      "med": "2026-12-21",
+      "nota": "Ep. 02 (1h04min). Publicado 2-dic. Medicion 21-dic: YT 4.840 vistas / 75 likes / 5 comentarios; Spotify 98 escuchas y descargas. Cross-promo 'Te Tengo Un Cuento'."
     },
     {
       "n": "Kike Santander",
@@ -1252,13 +1351,13 @@
       "sp": "https://open.spotify.com/episode/6yQoms2fEnccjyxmOOAukt",
       "tt": "",
       "m": {
-        "vyt": 910,
+        "vyt": 930,
         "lyt": 60,
         "cyt": 7,
-        "rsp": 181
+        "rsp": 74
       },
-      "med": "2026-12-18",
-      "nota": "Ep. 01 (1h09min). Publicado 25-nov. Medicion 18-dic: YT 910 vistas / 60 likes (sin re-verificar hoy) / 7 comentarios; Spotify 181 escuchas (audiencia 99). Base de la curva."
+      "med": "2026-12-21",
+      "nota": "Ep. 01 (1h09min). Publicado 25-nov. Medicion 21-dic: YT 930 vistas / 60 likes / 7 comentarios; Spotify 74 escuchas y descargas (metrica nueva de Spotify). Base de la curva."
     },
     {
       "n": "Joaquin de Luz",
@@ -1495,13 +1594,13 @@
       "sp": "",
       "tt": "",
       "m": {
-        "vyt": 340,
-        "lyt": 13,
+        "vyt": 919,
+        "lyt": 25,
         "cyt": 3,
-        "rsp": 18
+        "rsp": 48
       },
-      "med": "2026-12-18",
-      "nota": "Ep. 04 (1h11min). Publicado 16-dic. Medicion 18-dic: YT 340 vistas / 13 likes (sin re-verificar hoy) / 3 comentarios; Spotify 18 escuchas (audiencia 13). Fuerte traccion por Short 'La mente positiva te puede salvar' (2,0K vis primeras 17h, 73% visto medio, 48 likes). Ventana de amplificacion abierta."
+      "med": "2026-12-21",
+      "nota": "Ep. 04 (1h11min). Publicado 16-dic. Medicion 21-dic: YT 919 vistas / 25 likes / 3 comentarios; Spotify 48 escuchas y descargas. Fuerte traccion por Short 'La mente positiva te puede salvar' (2,8K vis 28d). Ventana de amplificacion abierta."
     },
     {
       "n": "Marisa Hirtz",
