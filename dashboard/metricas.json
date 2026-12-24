@@ -115,6 +115,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-24",
+          "seg": 31300,
+          "pub": 1670,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -223,6 +232,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-24",
+          "seg": 1623,
+          "pub": 17,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -316,6 +334,15 @@
         },
         {
           "f": "2026-12-21",
+          "seg": 2270,
+          "pub": 210,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-24",
           "seg": 2270,
           "pub": 210,
           "alc": null,
@@ -439,6 +466,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-24",
+          "seg": 438,
+          "pub": null,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -547,6 +583,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-24",
+          "seg": 1372,
+          "pub": 22,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -641,6 +686,15 @@
         {
           "f": "2026-12-21",
           "seg": 418,
+          "pub": 15,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-24",
+          "seg": 419,
           "pub": 15,
           "alc": null,
           "vis": null,
@@ -763,6 +817,15 @@
           "vis": 523,
           "int": 0,
           "hrs": null
+        },
+        {
+          "f": "2026-12-24",
+          "seg": 82,
+          "pub": 5,
+          "alc": 168,
+          "vis": 523,
+          "int": 0,
+          "hrs": null
         }
       ]
     },
@@ -858,6 +921,15 @@
           "f": "2026-12-21",
           "seg": 1251,
           "pub": 476,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-24",
+          "seg": 1253,
+          "pub": 479,
           "alc": null,
           "vis": null,
           "int": null,
@@ -979,6 +1051,15 @@
           "vis": null,
           "int": null,
           "hrs": null
+        },
+        {
+          "f": "2026-12-24",
+          "seg": 383,
+          "pub": 214,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
         }
       ]
     },
@@ -1063,6 +1144,15 @@
         },
         {
           "f": "2026-12-21",
+          "seg": 48000,
+          "pub": null,
+          "alc": null,
+          "vis": null,
+          "int": null,
+          "hrs": null
+        },
+        {
+          "f": "2026-12-24",
           "seg": 48000,
           "pub": null,
           "alc": null,
@@ -1186,6 +1276,15 @@
           "vis": 21200,
           "int": null,
           "hrs": 1100
+        },
+        {
+          "f": "2026-12-24",
+          "seg": 345,
+          "pub": 19,
+          "alc": null,
+          "vis": 21200,
+          "int": null,
+          "hrs": 1200
         }
       ]
     }
@@ -1250,7 +1349,7 @@
         "rsp": 80
       },
       "med": "2026-12-24",
-      "nota": "Ep. 03 (43:46). Publicado 9-dic. Medicion 24-dic: YT 4.742 vistas / 12 likes / 2 comentarios; Spotify 80 escuchas y descargas. Ventana de amplificacion abierta (posible limitacion de ingresos / monetizacion)."
+      "nota": "Ep. 03 (43:46). Publicado 9-dic. Medicion 24-dic: YT 4.742 vistas / 12 likes / 2 comentarios; Spotify 80 escuchas y descargas. 3a semana de amplificacion abierta."
     },
     {
       "n": "Jesus Elbittar (a confirmar)",
@@ -1341,19 +1440,19 @@
       "donde": "Sesiones previas",
       "drive": "https://drive.google.com/file/d/17b8t9wtxy7CMwmDiQO7_omIEtYAowmvu/view",
       "estado": "Publicado",
-      "fpub": "2026-12-22",
+      "fpub": "2026-12-23",
       "yt": "https://www.youtube.com/watch?v=nOyfcO56epk",
       "ig": "",
-      "sp": "https://open.spotify.com/episode/046Qv97P0mdj99vpH8RDrd",
+      "sp": "",
       "tt": "",
       "m": {
         "vyt": 177,
-        "lyt": 9,
+        "lyt": 5,
         "cyt": 2,
         "rsp": 34
       },
       "med": "2026-12-24",
-      "nota": "Ep. 05 'La dama de hierro tambien llora' (54:27). PUBLICADO: estreno 22-dic-2026 en YouTube y Spotify (la programacion inicial decia 23-dic; Studio y Spotify muestran 22-dic). Medicion 24-dic: YT 177 vistas / 9 likes / 2 comentarios; Spotify 34 escuchas y descargas. Angulo humano, sin carga partidaria. Semana de amplificacion."
+      "nota": "Ep. 05 'La dama de hierro tambien llora' (54:27). PUBLICADO (YouTube 23-dic; Spotify estreno 22-dic). Medicion 24-dic: YT 177 vistas / 5 likes / 2 comentarios; Spotify 34 escuchas y descargas / 12h06min. Angulo humano, sin carga partidaria."
     },
     {
       "n": "Dr. Luis Corrales",
@@ -1461,7 +1560,7 @@
         "rsp": 195
       },
       "med": "2026-12-24",
-      "nota": "Ep. 01 (1h09min). Publicado 25-nov. Medicion 24-dic: YT 949 vistas / 60 likes / 7 comentarios; Spotify 195 escuchas y descargas (fuerte alza, +121 vs 74 del 21-dic). Base de la curva."
+      "nota": "Ep. 01 (1h09min). Publicado 25-nov. Medicion 24-dic: YT 949 vistas / 60 likes / 7 comentarios; Spotify 195 escuchas y descargas. Base de la curva."
     },
     {
       "n": "Joaquin de Luz",
@@ -1704,7 +1803,7 @@
         "rsp": 61
       },
       "med": "2026-12-24",
-      "nota": "Ep. 04 (1h11min). Publicado 16-dic. Medicion 24-dic: YT 982 vistas / 27 likes / 3 comentarios; Spotify 61 escuchas y descargas. Fuerte traccion por Short 'La mente positiva te puede salvar' (2,8K vis 28d). Ventana de amplificacion abierta."
+      "nota": "Ep. 04 (1h11min). Publicado 16-dic. Medicion 24-dic: YT 982 vistas / 27 likes / 3 comentarios; Spotify 61 escuchas y descargas. Fuerte traccion por Short 'La mente positiva te puede salvar'. Ventana de amplificacion abierta."
     },
     {
       "n": "Marisa Hirtz",
